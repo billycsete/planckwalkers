@@ -1,39 +1,39 @@
 {
-  "fetchedAt": "2026-11-10T11:02:35.288Z",
+  "fetchedAt": "2026-12-03T02:04:42.488Z",
   "characters": {
     "Kali Mari": {
       "name": "Kali Mari",
-      "level": 15,
+      "level": 21,
       "className": "Mage",
       "race": "High Order Skyborne"
     },
     "Gliff Cavin": {
       "name": "Gliff Cavin",
-      "level": 28,
+      "level": 42,
       "className": "Priest",
       "race": "Dwarf"
     },
     "Nox Pox": {
       "name": "Nox Pox",
-      "level": 26,
+      "level": 45,
       "className": "Warlock",
       "race": "Gnome"
     },
     "Bjorn Wild": {
       "name": "Bjorn Wild",
-      "level": 16,
+      "level": 26,
       "className": "Druid",
       "race": "High Order Skyborne"
     },
     "Pan Sylvan": {
       "name": "Pan Sylvan",
-      "level": 14,
+      "level": 22,
       "className": "Hunter",
       "race": "Night Elf"
     },
     "Sielle Arcayus": {
       "name": "Sielle Arcayus",
-      "level": 26,
+      "level": 44,
       "className": "Rogue",
       "race": "Human"
     },
@@ -43,69 +43,129 @@
       "className": "Hunter",
       "race": "Human"
     },
+    "Kinnann Mugbrew": {
+      "name": "Kinnann Mugbrew",
+      "level": 11,
+      "className": "Hunter",
+      "race": "Dwarf"
+    },
     "Thumps Pumps": {
       "name": "Thumps Pumps",
-      "level": 33,
+      "level": 60,
       "className": "Paladin",
       "race": "Human"
     },
+    "Thumps Bumps": {
+      "name": "Thumps Bumps",
+      "level": 36,
+      "className": "Priest",
+      "race": "Dwarf"
+    },
+    "Thumps Dumps": {
+      "name": "Thumps Dumps",
+      "level": 25,
+      "className": "Shaman",
+      "race": "Dwarf"
+    },
     "Thund Urstorm": {
       "name": "Thund Urstorm",
-      "level": 16,
+      "level": 25,
       "className": "Shaman",
       "race": "Dwarf"
     },
     "Zan Devistan": {
       "name": "Zan Devistan",
-      "level": 29,
+      "level": 31,
       "className": "Hunter",
       "race": "Human"
     },
+    "Hosanna Littlefaith": {
+      "name": "Hosanna Littlefaith",
+      "level": 11,
+      "className": "Priest",
+      "race": "Gnome"
+    },
     "Dreizig Lightsworn": {
       "name": "Dreizig Lightsworn",
-      "level": 26,
+      "level": 43,
       "className": "Paladin",
       "race": "Human"
     },
-    "Emi Skye": {
-      "name": "Emi Skye",
-      "level": 21,
+    "Cresentia Skylance": {
+      "name": "Cresentia Skylance",
+      "level": 34,
       "className": "Druid",
       "race": "High Order Skyborne"
     },
+    "Canhas Cheeseburger": {
+      "name": "Canhas Cheeseburger",
+      "level": 33,
+      "className": "Mage",
+      "race": "High Order Skyborne"
+    },
+    "Emi Skye": {
+      "name": "Emi Skye",
+      "level": 25,
+      "className": "Druid",
+      "race": "High Order Skyborne"
+    },
+    "Emi Ame": {
+      "name": "Emi Ame",
+      "level": 21,
+      "className": "Mage",
+      "race": "Human"
+    },
+    "Cloudie Skye": {
+      "name": "Cloudie Skye",
+      "level": 28,
+      "className": "Paladin",
+      "race": "Human"
+    },
+    "Cloudie Ame": {
+      "name": "Cloudie Ame",
+      "level": 28,
+      "className": "Shaman",
+      "race": "Dwarf"
+    },
     "Conan Sequence": {
       "name": "Conan Sequence",
-      "level": 32,
+      "level": 60,
       "className": "Warrior",
       "race": "Night Elf"
     },
     "Criticus Maximus": {
       "name": "Criticus Maximus",
-      "level": 15,
+      "level": 25,
       "className": "Shaman",
       "race": "Dwarf"
     },
     "Varrah Frost": {
       "name": "Varrah Frost",
-      "level": 20,
+      "level": 51,
       "className": "Mage",
       "race": "Human"
     },
     "Elroth Galewyn": {
       "name": "Elroth Galewyn",
-      "level": 20,
+      "level": 33,
       "className": "Rogue",
+      "race": "Human"
+    },
+    "Darielas Youngfield": {
+      "name": "Darielas Youngfield",
+      "level": 23,
+      "className": "Warrior",
       "race": "Human"
     },
     "Cheese Weaver": {
       "name": "Cheese Weaver",
-      "level": 13,
+      "level": 18,
       "className": "Warlock",
       "race": "Gnome"
     },
     "Davidd Goggins": {
       "name": "Davidd Goggins",
-      "level": 22,
+      "level": 23,
       "className": "Rogue",
       "race": "Night Elf"
     }
