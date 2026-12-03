@@ -1,3 +1,4 @@
+import { Swords } from 'lucide-react'
 import type { CharacterSummary } from '../data/character-types.ts'
 import ClassIcon from './ClassIcon.tsx'
 
@@ -43,7 +44,7 @@ export function XpBar({ character }: { character: CharacterSummary }) {
 }
 
 // The hover card on the timeline: who they are, how far into the level, their build and trades
-export default function CharacterCard({ character }: { character: CharacterSummary }) {
+export default function CharacterCard({ character, onOpen }: { character: CharacterSummary; onOpen: () => void }) {
   const talents = talentLine(character.talents)
   const trades = character.professions?.filter((p) => p.primary)
   return (
@@ -75,10 +76,11 @@ export default function CharacterCard({ character }: { character: CharacterSumma
           )}
         </dl>
       )}
-      <p className="flex justify-between gap-2 opacity-60">
-        <span>{character.lastLogin ? `Online ${lastOnline(character.lastLogin)}` : ''}</span>
-        <span>Click for gear</span>
-      </p>
+      {character.lastLogin && <p className="opacity-60">Online {lastOnline(character.lastLogin)}</p>}
+      <button type="button" className="btn btn-primary btn-sm w-full gap-1.5" onClick={onOpen}>
+        <Swords className="size-4" aria-hidden />
+        View gear & stats
+      </button>
     </div>
   )
 }

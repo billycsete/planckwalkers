@@ -348,20 +348,24 @@ export default function Timeline() {
                       // A hovered icon lifts above a neighbor at a similar level.
                       <div
                         key={character.name}
-                        className="tooltip tooltip-right absolute top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 hover:z-30"
+                        className="group absolute top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 hover:z-30 focus-within:z-30"
                         style={{ left: dayX(expectedDay(character.level)) }}
                       >
-                        <div className="tooltip-content p-3">
-                          <CharacterCard character={character} />
-                        </div>
                         <button
                           type="button"
-                          className="rounded-full"
+                          className="block rounded-full transition-transform duration-150 group-hover:scale-115 focus-visible:scale-115"
                           aria-label={`${character.name}, level ${character.level} ${character.race} ${character.className}: open character sheet`}
                           onClick={() => setSheet(character)}
                         >
                           <ClassBadge character={character} />
                         </button>
+                        {/* The card is part of the hovered group, and its left padding bridges the gap from the icon, so the
+                            pointer can move onto it without it closing. It lingers briefly after the pointer leaves. */}
+                        <div className="invisible absolute top-1/2 left-full -translate-y-1/2 pl-2 opacity-0 transition-[opacity,visibility] delay-150 duration-150 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:delay-0 group-hover:visible group-hover:opacity-100 group-hover:delay-0">
+                          <div className="rounded-box bg-neutral p-3 text-neutral-content shadow-xl">
+                            <CharacterCard character={character} onOpen={() => setSheet(character)} />
+                          </div>
+                        </div>
                       </div>
                     ))}
                   </div>
