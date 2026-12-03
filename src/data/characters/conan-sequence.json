@@ -1,0 +1,670 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/48/7112752-main-raw.png",
+  "items": [
+    {
+      "slot": "HEAD",
+      "id": 11746,
+      "name": "Golem Skull Helm",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Head",
+      "subclass": "Plate",
+      "armor": "477 Armor",
+      "stats": [
+        {
+          "text": "+18 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+18 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+8 Defense",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 80 / 80",
+      "requires": "Requires Level 51",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133125.jpg"
+    },
+    {
+      "slot": "NECK",
+      "id": 12031,
+      "name": "Lodestone Necklace of the Champion",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Neck",
+      "stats": [
+        {
+          "text": "+4 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+2 Defense",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 39",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133294.jpg"
+    },
+    {
+      "slot": "SHOULDER",
+      "id": 20517,
+      "name": "Razorsteel Shoulders",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Shoulder",
+      "subclass": "Plate",
+      "armor": "410 Armor",
+      "stats": [
+        {
+          "text": "+10 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+10 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+10 Hit",
+          "bonus": true
+        }
+      ],
+      "spells": [
+        "Equip: When struck in combat, inflicts 3 Physical damage to the attacker."
+      ],
+      "durability": "Durability 80 / 80",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135047.jpg"
+    },
+    {
+      "slot": "SHIRT",
+      "id": 270334,
+      "name": "Sweat-Stained Shirt",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135009.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 275005,
+      "name": "Krol'dok Warplate Chest",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Plate",
+      "armor": "490 Armor",
+      "stats": [
+        {
+          "text": "+10 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+10 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+13 Defense",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Attack Power +8 and Armor +32",
+      "spells": [],
+      "set": {
+        "name": "Krol'dok Battlegear",
+        "progress": "(1/5)",
+        "effects": [
+          {
+            "text": "(2) Set: +100 Armor.",
+            "active": false
+          },
+          {
+            "text": "(3) Set: Increased Defense +5.",
+            "active": false
+          },
+          {
+            "text": "(4) Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 135 / 135",
+      "requires": "Requires Level 41",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132736.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 16736,
+      "name": "Belt of Valor",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Waist",
+      "subclass": "Plate",
+      "armor": "341 Armor",
+      "stats": [
+        {
+          "text": "+7 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+14 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+12 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+6 Defense",
+          "bonus": true
+        },
+        {
+          "text": "+4 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "set": {
+        "name": "Battlegear of Valor",
+        "progress": "(3/8)",
+        "effects": [
+          {
+            "text": "Set: +8 All Resistances.",
+            "active": true
+          },
+          {
+            "text": "Set: +15 Strength.",
+            "active": true
+          },
+          {
+            "text": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+            "active": false
+          },
+          {
+            "text": "(6) Set: Restores 15 health per 5 sec.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 45 / 45",
+      "requires": "Requires Level 53",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132523.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 11802,
+      "name": "Lavacrest Leggings",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Legs",
+      "subclass": "Plate",
+      "armor": "531 Armor",
+      "stats": [
+        {
+          "text": "+27 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+12 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 100 / 100",
+      "requires": "Requires Level 53",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134584.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 13381,
+      "name": "Master Cannoneer Boots",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Feet",
+      "subclass": "Plate",
+      "armor": "438 Armor",
+      "stats": [
+        {
+          "text": "+10 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+21 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+5 Block",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Mithril Spurs",
+      "spells": [],
+      "durability": "Durability 63 / 65",
+      "requires": "Requires Level 56",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132590.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 16735,
+      "name": "Bracers of Valor",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Wrist",
+      "subclass": "Plate",
+      "armor": "261 Armor",
+      "stats": [
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+7 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+14 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+2 Defense",
+          "bonus": true
+        },
+        {
+          "text": "+2 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "set": {
+        "name": "Battlegear of Valor",
+        "progress": "(3/8)",
+        "effects": [
+          {
+            "text": "Set: +8 All Resistances.",
+            "active": true
+          },
+          {
+            "text": "Set: +15 Strength.",
+            "active": true
+          },
+          {
+            "text": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+            "active": false
+          },
+          {
+            "text": "(6) Set: Restores 15 health per 5 sec.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 45 / 45",
+      "requires": "Requires Level 52",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132617.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 16737,
+      "name": "Gauntlets of Valor",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Hands",
+      "subclass": "Plate",
+      "armor": "386 Armor",
+      "stats": [
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+17 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+10 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+4 Defense",
+          "bonus": true
+        },
+        {
+          "text": "+8 Spirit",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Attack Power +10 and Armor +40",
+      "spells": [],
+      "set": {
+        "name": "Battlegear of Valor",
+        "progress": "(3/8)",
+        "effects": [
+          {
+            "text": "Set: +8 All Resistances.",
+            "active": true
+          },
+          {
+            "text": "Set: +15 Strength.",
+            "active": true
+          },
+          {
+            "text": "(4) Set: When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+            "active": false
+          },
+          {
+            "text": "(6) Set: Restores 15 health per 5 sec.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 45 / 45",
+      "requires": "Requires Level 54",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132960.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 12548,
+      "name": "Magni's Will",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+7 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+8 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+14 Critical Strike",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133347.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 276396,
+      "name": "Ezra's Seal of Authenticity",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+9 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+12 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+3 Defense",
+          "bonus": true
+        },
+        {
+          "text": "+6 Dodge",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 54",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133363.jpg"
+    },
+    {
+      "slot": "TRINKET_1",
+      "id": 270275,
+      "name": "Cleansed Vilebranch Medallion",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Trinket",
+      "stats": [
+        {
+          "text": "+7 Hit",
+          "bonus": true
+        }
+      ],
+      "spells": [
+        "Equip: +14 Attack Power. This effect is tripled in Forest and Grassland areas."
+      ],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133792.jpg"
+    },
+    {
+      "slot": "TRINKET_2",
+      "id": 13171,
+      "name": "Smokey's Lighter",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Trinket",
+      "stats": [],
+      "spells": [
+        "Use: Flick the lighter, dealing 210 Fire damage to all enemies in a cone in front of you. Deals 2 times as much damage to Plants. (1 Min 30 Sec Cooldown)"
+      ],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135825.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 276737,
+      "name": "Cloak of the Tidemistress",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "37 Armor",
+      "stats": [
+        {
+          "text": "+13 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+5 Hit",
+          "bonus": true
+        },
+        {
+          "text": "+60 Bonus Armor",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 47",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133757.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 17705,
+      "name": "Thrash Blade",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "One-Hand",
+      "subclass": "Sword",
+      "weapon": {
+        "damage": "66 - 124 Damage",
+        "speed": "Speed 2.70",
+        "dps": "(35.2 damage per second)"
+      },
+      "stats": [],
+      "enchant": "Enchanted: Crusader",
+      "spells": [
+        "Chance on hit: Grants an extra attack on your next swing."
+      ],
+      "durability": "Durability 89 / 90",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135346.jpg"
+    },
+    {
+      "slot": "OFF_HAND",
+      "id": 280063,
+      "name": "Bloodfur Bulwark",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Off Hand",
+      "subclass": "Shield",
+      "armor": "2,057 Armor",
+      "stats": [
+        {
+          "text": "+10 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+10 Block",
+          "bonus": true
+        },
+        {
+          "text": "+15 Block Value",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Thorium Spike (20-30)",
+      "spells": [],
+      "durability": "Durability 100 / 100",
+      "requires": "Requires Level 55",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134959.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 18738,
+      "name": "Carapace Spine Crossbow",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Ranged",
+      "subclass": "Crossbow",
+      "weapon": {
+        "damage": "82 - 124 Damage",
+        "speed": "Speed 3.30",
+        "dps": "(31.2 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+5 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+9 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 75 / 75",
+      "requires": "Requires Level 56",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135533.jpg"
+    },
+    {
+      "slot": "TABARD",
+      "id": 275042,
+      "name": "Farholde Keep Tabard",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Tabard",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/7941422.jpg"
+    },
+    {
+      "slot": "AMMO",
+      "id": 11285,
+      "name": "Jagged Arrow",
+      "quality": "COMMON",
+      "slotName": "Ammo",
+      "subclass": "Arrow",
+      "weapon": {
+        "damage": "Adds 13 damage per second",
+        "speed": "",
+        "dps": ""
+      },
+      "stats": [],
+      "spells": [],
+      "requires": "Requires Level 40",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135661.jpg"
+    }
+  ],
+  "stats": {
+    "health": 5534,
+    "power": 100,
+    "powerType": "Rage",
+    "strength": {
+      "base": 117,
+      "effective": 265
+    },
+    "agility": {
+      "base": 85,
+      "effective": 103
+    },
+    "stamina": {
+      "base": 109,
+      "effective": 275
+    },
+    "intellect": {
+      "base": 30,
+      "effective": 30
+    },
+    "spirit": {
+      "base": 45,
+      "effective": 64
+    },
+    "armor": 5766,
+    "defense": 358,
+    "attackPower": 722,
+    "rangedAttackPower": 278,
+    "spellPower": 0,
+    "spellHealing": 0,
+    "manaRegen": 0,
+    "meleeCrit": 11.150001,
+    "rangedCrit": 1,
+    "spellCrit": 1,
+    "meleeHit": 2.2,
+    "rangedHit": 2.2,
+    "spellHit": 2.2,
+    "dodge": 8.937801,
+    "parry": 12.32,
+    "block": 15.32,
+    "mainHand": {
+      "min": 225.76717,
+      "max": 289.56714,
+      "speed": 2.7,
+      "dps": 95.432274
+    },
+    "ranged": {
+      "min": 204.28142,
+      "max": 251.48143
+    },
+    "resistances": {
+      "arcane": 8,
+      "fire": 8,
+      "frost": 8,
+      "nature": 8,
+      "shadow": 8
+    }
+  }
+}

@@ -1,0 +1,465 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/6921/132/88558980-main-raw.png",
+  "items": [
+    {
+      "slot": "HEAD",
+      "id": 4039,
+      "name": "Nightsky Cowl",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Head",
+      "subclass": "Cloth",
+      "armor": "38 Armor",
+      "stats": [
+        {
+          "text": "+12 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 20 / 45",
+      "requires": "Requires Level 30",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133132.jpg"
+    },
+    {
+      "slot": "NECK",
+      "id": 6695,
+      "name": "Stygian Bone Amulet",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Neck",
+      "stats": [
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+12 Spell Damage Vs Undead",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 29",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133291.jpg"
+    },
+    {
+      "slot": "SHOULDER",
+      "id": 7684,
+      "name": "Bloodmage Mantle",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Shoulder",
+      "subclass": "Cloth",
+      "armor": "38 Armor",
+      "stats": [
+        {
+          "text": "+9 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+9 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+9 Health Per 5 Sec.",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 42 / 50",
+      "requires": "Requires Level 30",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135036.jpg"
+    },
+    {
+      "slot": "SHIRT",
+      "id": 53,
+      "name": "Neophyte's Shirt",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135005.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 6324,
+      "name": "Robes of Arugal",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Cloth",
+      "armor": "46 Armor",
+      "stats": [
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+6 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+18 Spell Healing",
+          "bonus": true
+        },
+        {
+          "text": "+8 Shadow Resistance",
+          "bonus": false
+        },
+        {
+          "text": "+6 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 44 / 80",
+      "requires": "Requires Level 23",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132672.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 251962,
+      "name": "Violet Sash",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Waist",
+      "subclass": "Cloth",
+      "armor": "27 Armor",
+      "stats": [
+        {
+          "text": "+9 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+6 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 14 / 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132493.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 12987,
+      "name": "Darkweave Breeches",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Legs",
+      "subclass": "Cloth",
+      "armor": "35 Armor",
+      "stats": [
+        {
+          "text": "+7 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+6 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 28 / 50",
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 274294,
+      "name": "Library Walkers",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Feet",
+      "subclass": "Cloth",
+      "armor": "35 Armor",
+      "stats": [
+        {
+          "text": "+9 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+13 Spell Healing",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 27 / 35",
+      "requires": "Requires Level 34",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 14187,
+      "name": "Raincaller Cuffs of the Channeler",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Wrist",
+      "subclass": "Cloth",
+      "armor": "18 Armor",
+      "stats": [
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+2 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+2 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 12 / 25",
+      "requires": "Requires Level 23",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 7106,
+      "name": "Zodiac Gloves",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Hands",
+      "subclass": "Cloth",
+      "armor": "28 Armor",
+      "stats": [
+        {
+          "text": "+4 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+7 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 18 / 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132954.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 6750,
+      "name": "Snake Hoop",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+5 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+6 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133348.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 270051,
+      "name": "Ladimore Heirloom Ring",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+6 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133350.jpg"
+    },
+    {
+      "slot": "TRINKET_1",
+      "id": 280766,
+      "name": "Satchel of Potions",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Trinket",
+      "stats": [],
+      "spells": [
+        "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
+      ],
+      "description": "Not every potion is meant for consumption.",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 271716,
+      "name": "Explorer's League Dustcover",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "25 Armor",
+      "stats": [
+        {
+          "text": "+5 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+5 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133773.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 2816,
+      "name": "Death Speaker Scepter",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Main Hand",
+      "subclass": "Mace",
+      "weapon": {
+        "damage": "28 - 52 Damage",
+        "speed": "Speed 2.80",
+        "dps": "(14.3 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+68 Spell Healing",
+          "bonus": true
+        },
+        {
+          "text": "+12 Health Per 5 Sec.",
+          "bonus": true
+        },
+        {
+          "text": "+28 Shadow Damage",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 63 / 90",
+      "requires": "Requires Level 28",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133482.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 5215,
+      "name": "Ember Wand of the Sorcerer",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Ranged",
+      "subclass": "Wand",
+      "weapon": {
+        "damage": "35 - 66 Fire Damage",
+        "speed": "Speed 1.50",
+        "dps": "(33.7 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+4 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+2 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+2 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 44 / 55",
+      "requires": "Requires Level 36",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135473.jpg"
+    }
+  ],
+  "stats": {
+    "health": 1102,
+    "power": 2620,
+    "powerType": "Mana",
+    "strength": {
+      "base": 30,
+      "effective": 30
+    },
+    "agility": {
+      "base": 26,
+      "effective": 31
+    },
+    "stamina": {
+      "base": 38,
+      "effective": 57
+    },
+    "intellect": {
+      "base": 70,
+      "effective": 140
+    },
+    "spirit": {
+      "base": 73,
+      "effective": 104
+    },
+    "armor": 352,
+    "defense": 172,
+    "attackPower": 20,
+    "rangedAttackPower": 0,
+    "spellPower": 54,
+    "spellHealing": 160,
+    "manaRegen": 96,
+    "meleeCrit": 1.0277002,
+    "rangedCrit": 5.0677004,
+    "spellCrit": 5.0559998,
+    "meleeHit": 1,
+    "rangedHit": 1,
+    "spellHit": 1,
+    "dodge": 4.7477,
+    "parry": 0,
+    "block": 0,
+    "mainHand": {
+      "min": 32,
+      "max": 56,
+      "speed": 2.8,
+      "dps": 15.714286
+    },
+    "offHand": {
+      "min": 1.9285716,
+      "max": 1.9285716,
+      "speed": 2,
+      "dps": 0.9642858
+    },
+    "ranged": {
+      "min": 43.75,
+      "max": 82.5
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 0,
+      "nature": 0,
+      "shadow": 8
+    }
+  }
+}

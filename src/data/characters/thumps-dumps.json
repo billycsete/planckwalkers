@@ -1,0 +1,390 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/6921/108/77777516-main-raw.png",
+  "items": [
+    {
+      "slot": "NECK",
+      "id": 281290,
+      "name": "Replica Crescent Necklace",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Neck",
+      "stats": [
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "description": "A cheap imitation of a sentimental necklace. With the original returned, this gift has been given meaning of its own.",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133298.jpg"
+    },
+    {
+      "slot": "SHOULDER",
+      "id": 4314,
+      "name": "Double-Stitched Woolen Shoulders",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Shoulder",
+      "subclass": "Cloth",
+      "armor": "27 Armor",
+      "stats": [
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+4 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 30 / 35",
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135037.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 6552,
+      "name": "Bard's Tunic of Healing",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Chest",
+      "subclass": "Leather",
+      "armor": "76 Armor",
+      "stats": [
+        {
+          "text": "+4 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+13 Spell Healing",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 56 / 70",
+      "requires": "Requires Level 14",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135015.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 286980,
+      "name": "Rotmender's Sash",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Waist",
+      "subclass": "Cloth",
+      "armor": "22 Armor",
+      "stats": [
+        {
+          "text": "+6 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+6 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "set": {
+        "name": "Rotmender's Raiment",
+        "progress": "(1/5)",
+        "effects": [
+          {
+            "text": "(2) Set: +5 Shadow Resistance.",
+            "active": false
+          },
+          {
+            "text": "(3) Set: +10 Intellect.",
+            "active": false
+          },
+          {
+            "text": "(4) Set: When your Mana falls below 15%, restore 200 Mana over 10 sec. Restores twice as much Mana in Haunted and Wasteland areas. May only occur once every 5 min.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Grants your healing spells a chance to heal for an additional 40 Health every 3 sec for 15 sec.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 17 / 20",
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132500.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 14171,
+      "name": "Buccaneer's Pants of the Owl",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Legs",
+      "subclass": "Cloth",
+      "armor": "31 Armor",
+      "stats": [
+        {
+          "text": "+5 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 37 / 45",
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 15111,
+      "name": "Rigid Moccasins of Healing",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Feet",
+      "subclass": "Leather",
+      "armor": "54 Armor",
+      "stats": [
+        {
+          "text": "+4 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+11 Spell Healing",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 29 / 35",
+      "requires": "Requires Level 16",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132537.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 281256,
+      "name": "Repurposed Hair Band",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Wrist",
+      "subclass": "Cloth",
+      "armor": "15 Armor",
+      "stats": [
+        {
+          "text": "+2 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+2 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 19 / 20",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132603.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 12977,
+      "name": "Magefist Gloves",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Hands",
+      "subclass": "Cloth",
+      "armor": "23 Armor",
+      "stats": [
+        {
+          "text": "+5 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+3 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+4 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 18 / 20",
+      "requires": "Requires Level 15",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132961.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 12053,
+      "name": "Volcanic Rock Ring",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+3 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+1 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 16",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 5622,
+      "name": "Clergy Ring",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+1 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132522.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 5542,
+      "name": "Pearl-clasped Cloak",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Back",
+      "armor": "16 Armor",
+      "stats": [
+        {
+          "text": "+3 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+2 Spell Power",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: +2 All Resistances",
+      "spells": [],
+      "requires": "Requires Level 14",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133763.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 5201,
+      "name": "Emberstone Staff",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Two-Hand",
+      "subclass": "Staff",
+      "weapon": {
+        "damage": "34 - 51 Damage",
+        "speed": "Speed 3.00",
+        "dps": "(14.2 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+8 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+8 Fire Resistance",
+          "bonus": false
+        }
+      ],
+      "enchant": "Flametongue 2",
+      "spells": [],
+      "durability": "Durability 80 / 80",
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135150.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 263412,
+      "name": "Totem of Charged Flames",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Relic",
+      "subclass": "Totem",
+      "stats": [],
+      "spells": [
+        "Equip: Reduces the mana cost of Flame Shock and Lightning Bolt by 5 Mana."
+      ],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134919.jpg"
+    }
+  ],
+  "stats": {
+    "health": 1025,
+    "power": 1200,
+    "powerType": "Mana",
+    "strength": {
+      "base": 44,
+      "effective": 44
+    },
+    "agility": {
+      "base": 26,
+      "effective": 29
+    },
+    "stamina": {
+      "base": 48,
+      "effective": 71
+    },
+    "intellect": {
+      "base": 41,
+      "effective": 65
+    },
+    "spirit": {
+      "base": 46,
+      "effective": 63
+    },
+    "armor": 322,
+    "defense": 120,
+    "attackPower": 118,
+    "rangedAttackPower": 0,
+    "spellPower": 38,
+    "spellHealing": 54,
+    "manaRegen": 70,
+    "meleeCrit": 4.3959,
+    "rangedCrit": 0.3159002,
+    "spellCrit": 5.043,
+    "meleeHit": 3,
+    "rangedHit": 3,
+    "spellHit": 3,
+    "dodge": 4.3159,
+    "parry": 0,
+    "block": 4.8,
+    "mainHand": {
+      "min": 59.285713,
+      "max": 76.28571,
+      "speed": 3,
+      "dps": 22.595238
+    },
+    "offHand": {
+      "min": 8.928572,
+      "max": 8.928572,
+      "speed": 2,
+      "dps": 4.464286
+    },
+    "ranged": {
+      "min": 1,
+      "max": 1
+    },
+    "resistances": {
+      "arcane": 2,
+      "fire": 10,
+      "frost": 2,
+      "nature": 2,
+      "shadow": 2
+    }
+  }
+}

@@ -1,173 +1,1401 @@
 {
-  "fetchedAt": "2026-12-03T02:04:42.488Z",
+  "fetchedAt": "2026-12-03T08:10:29.646Z",
   "characters": {
     "Kali Mari": {
       "name": "Kali Mari",
+      "slug": "kali-mari",
       "level": 21,
       "className": "Mage",
-      "race": "High Order Skyborne"
+      "race": "High Order Skyborne",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/245/720117-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 17932,
+      "xpToNext": 25200,
+      "lastLogin": 1796195176000,
+      "talents": [
+        {
+          "tree": "Arcane",
+          "points": 13
+        }
+      ],
+      "professions": [
+        {
+          "name": "Alchemy",
+          "skill": 33,
+          "max": 75,
+          "primary": true
+        },
+        {
+          "name": "Herbalism",
+          "skill": 95,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 112,
+          "max": 150,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 95,
+          "max": 150,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 60,
+          "max": 75,
+          "primary": false
+        }
+      ]
     },
     "Gliff Cavin": {
       "name": "Gliff Cavin",
+      "slug": "gliff-cavin",
       "level": 42,
       "className": "Priest",
-      "race": "Dwarf"
+      "race": "Dwarf",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/96/5487712-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 33411,
+      "xpToNext": 101000,
+      "lastLogin": 1796186641000,
+      "talents": [
+        {
+          "tree": "Discipline",
+          "points": 7
+        },
+        {
+          "tree": "Holy",
+          "points": 25
+        }
+      ],
+      "professions": [
+        {
+          "name": "Tailoring",
+          "skill": 142,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Skinning",
+          "skill": 265,
+          "max": 300,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 225,
+          "max": 300,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 125,
+          "max": 225,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 180,
+          "max": 225,
+          "primary": false
+        }
+      ]
     },
     "Nox Pox": {
       "name": "Nox Pox",
-      "level": 45,
+      "slug": "nox-pox",
+      "level": 46,
       "className": "Warlock",
-      "race": "Gnome"
+      "race": "Gnome",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6794/35/2837027-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 10366,
+      "xpToNext": 123200,
+      "lastLogin": 1796282707000,
+      "talents": [
+        {
+          "tree": "Affliction",
+          "points": 39
+        },
+        {
+          "tree": "Demonology",
+          "points": 1
+        }
+      ],
+      "professions": [
+        {
+          "name": "Tailoring",
+          "skill": 220,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Skinning",
+          "skill": 225,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 228,
+          "max": 300,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 167,
+          "max": 225,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 225,
+          "max": 300,
+          "primary": false
+        }
+      ]
     },
     "Bjorn Wild": {
       "name": "Bjorn Wild",
+      "slug": "bjorn-wild",
       "level": 26,
       "className": "Druid",
-      "race": "High Order Skyborne"
+      "race": "High Order Skyborne",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6794/104/545640-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 9105,
+      "xpToNext": 36400,
+      "lastLogin": 1796284490000,
+      "talents": [
+        {
+          "tree": "Feral Combat",
+          "points": 17
+        },
+        {
+          "tree": "Restoration",
+          "points": 3
+        }
+      ],
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 200,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Skinning",
+          "skill": 152,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 150,
+          "max": 150,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 148,
+          "max": 225,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 151,
+          "max": 225,
+          "primary": false
+        }
+      ]
     },
     "Pan Sylvan": {
       "name": "Pan Sylvan",
+      "slug": "pan-sylvan",
       "level": 22,
       "className": "Hunter",
-      "race": "Night Elf"
+      "race": "Night Elf",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/40/1542184-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 26427,
+      "xpToNext": 27300,
+      "lastLogin": 1796195342000,
+      "talents": [
+        {
+          "tree": "Beast Mastery",
+          "points": 16
+        }
+      ],
+      "professions": [
+        {
+          "name": "Mining",
+          "skill": 114,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Engineering",
+          "skill": 150,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 56,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 109,
+          "max": 150,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 139,
+          "max": 225,
+          "primary": false
+        }
+      ]
     },
     "Sielle Arcayus": {
       "name": "Sielle Arcayus",
+      "slug": "sielle-arcayus",
       "level": 44,
       "className": "Rogue",
-      "race": "Human"
+      "race": "Human",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/74/5508938-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 35653,
+      "xpToNext": 111800,
+      "lastLogin": 1796283292000,
+      "talents": [
+        {
+          "tree": "Combat",
+          "points": 35
+        }
+      ],
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 164,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Skinning",
+          "skill": 270,
+          "max": 300,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 297,
+          "max": 300,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 215,
+          "max": 225,
+          "primary": false
+        }
+      ]
     },
     "Sleast Astolin": {
       "name": "Sleast Astolin",
+      "slug": "sleast-astolin",
       "level": 13,
       "className": "Hunter",
-      "race": "Human"
+      "race": "Human",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/188/14976444-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 2657,
+      "xpToNext": 11400,
+      "lastLogin": 1794018435000,
+      "talents": [
+        {
+          "tree": "Survival",
+          "points": 3
+        }
+      ],
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 35,
+          "max": 75,
+          "primary": true
+        },
+        {
+          "name": "Skinning",
+          "skill": 76,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 1,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 20,
+          "max": 75,
+          "primary": false
+        }
+      ]
     },
     "Kinnann Mugbrew": {
       "name": "Kinnann Mugbrew",
+      "slug": "kinnann-mugbrew",
       "level": 11,
       "className": "Hunter",
-      "race": "Dwarf"
+      "race": "Dwarf",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/25/29059609-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 6381,
+      "xpToNext": 8800,
+      "lastLogin": 1795678336000,
+      "talents": [
+        {
+          "tree": "Beast Mastery",
+          "points": 2
+        }
+      ],
+      "professions": [
+        {
+          "name": "Skinning",
+          "skill": 77,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Mining",
+          "skill": 26,
+          "max": 75,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 1,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 1,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 16,
+          "max": 75,
+          "primary": false
+        }
+      ]
     },
     "Thumps Pumps": {
       "name": "Thumps Pumps",
+      "slug": "thumps-pumps",
       "level": 60,
       "className": "Paladin",
-      "race": "Human"
+      "race": "Human",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6921/125/923005-avatar.jpg",
+      "guild": "Planckwalkers",
+      "lastLogin": 1796280887000,
+      "talents": [
+        {
+          "tree": "Holy",
+          "points": 12
+        },
+        {
+          "tree": "Protection",
+          "points": 8
+        },
+        {
+          "tree": "Retribution",
+          "points": 31
+        }
+      ],
+      "professions": [
+        {
+          "name": "Mining",
+          "skill": 300,
+          "max": 300,
+          "primary": true
+        },
+        {
+          "name": "Engineering",
+          "skill": 300,
+          "max": 300,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 225,
+          "max": 300,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 53,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 300,
+          "max": 300,
+          "primary": false
+        }
+      ]
     },
     "Thumps Bumps": {
       "name": "Thumps Bumps",
+      "slug": "thumps-bumps",
       "level": 36,
       "className": "Priest",
-      "race": "Dwarf"
+      "race": "Dwarf",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6921/132/88558980-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 57254,
+      "xpToNext": 71600,
+      "lastLogin": 1796281022000,
+      "talents": [
+        {
+          "tree": "Discipline",
+          "points": 2
+        },
+        {
+          "tree": "Holy",
+          "points": 28
+        }
+      ],
+      "professions": [
+        {
+          "name": "Alchemy",
+          "skill": 300,
+          "max": 300,
+          "primary": true
+        },
+        {
+          "name": "Herbalism",
+          "skill": 217,
+          "max": 300,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 10,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 180,
+          "max": 225,
+          "primary": false
+        }
+      ]
     },
     "Thumps Dumps": {
       "name": "Thumps Dumps",
+      "slug": "thumps-dumps",
       "level": 25,
       "className": "Shaman",
-      "race": "Dwarf"
+      "race": "Dwarf",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6921/108/77777516-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 22030,
+      "xpToNext": 34000,
+      "lastLogin": 1796266930000,
+      "talents": [
+        {
+          "tree": "Restoration",
+          "points": 18
+        }
+      ],
+      "professions": [
+        {
+          "name": "Skinning",
+          "skill": 149,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 75,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 54,
+          "max": 75,
+          "primary": false
+        }
+      ]
     },
     "Thund Urstorm": {
       "name": "Thund Urstorm",
+      "slug": "thund-urstorm",
       "level": 25,
       "className": "Shaman",
-      "race": "Dwarf"
+      "race": "Dwarf",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/110/2096238-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 267,
+      "xpToNext": 34000,
+      "lastLogin": 1796239863000,
+      "talents": [
+        {
+          "tree": "Enhancement",
+          "points": 16
+        }
+      ],
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 38,
+          "max": 75,
+          "primary": true
+        },
+        {
+          "name": "Skinning",
+          "skill": 156,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 1,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 25,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 82,
+          "max": 150,
+          "primary": false
+        }
+      ]
     },
     "Zan Devistan": {
       "name": "Zan Devistan",
+      "slug": "zan-devistan",
       "level": 31,
       "className": "Hunter",
-      "race": "Human"
+      "race": "Human",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/185/8441017-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 45533,
+      "xpToNext": 50800,
+      "lastLogin": 1795336776000,
+      "talents": [
+        {
+          "tree": "Beast Mastery",
+          "points": 22
+        }
+      ],
+      "professions": [
+        {
+          "name": "Alchemy",
+          "skill": 123,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Herbalism",
+          "skill": 137,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 2,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 83,
+          "max": 150,
+          "primary": false
+        }
+      ]
     },
     "Hosanna Littlefaith": {
       "name": "Hosanna Littlefaith",
+      "slug": "hosanna-littlefaith",
       "level": 11,
       "className": "Priest",
-      "race": "Gnome"
+      "race": "Gnome",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/59/32375867-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 1743,
+      "xpToNext": 8800,
+      "lastLogin": 1795678104000,
+      "talents": [
+        {
+          "tree": "Shadow Magic",
+          "points": 2
+        }
+      ],
+      "professions": [
+        {
+          "name": "Alchemy",
+          "skill": 1,
+          "max": 75,
+          "primary": true
+        },
+        {
+          "name": "Herbalism",
+          "skill": 50,
+          "max": 75,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 1,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 1,
+          "max": 75,
+          "primary": false
+        }
+      ]
     },
     "Dreizig Lightsworn": {
       "name": "Dreizig Lightsworn",
-      "level": 43,
+      "slug": "dreizig-lightsworn",
+      "level": 44,
       "className": "Paladin",
-      "race": "Human"
+      "race": "Human",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6923/89/14633561-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 69391,
+      "xpToNext": 111800,
+      "lastLogin": 1796282530000,
+      "talents": [
+        {
+          "tree": "Protection",
+          "points": 31
+        },
+        {
+          "tree": "Retribution",
+          "points": 4
+        }
+      ],
+      "professions": [
+        {
+          "name": "Mining",
+          "skill": 186,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Blacksmithing",
+          "skill": 160,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 224,
+          "max": 225,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 159,
+          "max": 225,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 233,
+          "max": 300,
+          "primary": false
+        }
+      ]
     },
     "Cresentia Skylance": {
       "name": "Cresentia Skylance",
+      "slug": "cresentia-skylance",
       "level": 34,
       "className": "Druid",
-      "race": "High Order Skyborne"
+      "race": "High Order Skyborne",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6929/223/36384223-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 42826,
+      "xpToNext": 62800,
+      "lastLogin": 1796280614000,
+      "talents": [
+        {
+          "tree": "Feral Combat",
+          "points": 22
+        },
+        {
+          "tree": "Restoration",
+          "points": 3
+        }
+      ],
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 142,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Skinning",
+          "skill": 225,
+          "max": 300,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 224,
+          "max": 225,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 114,
+          "max": 150,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 139,
+          "max": 150,
+          "primary": false
+        }
+      ]
     },
     "Canhas Cheeseburger": {
       "name": "Canhas Cheeseburger",
+      "slug": "canhas-cheeseburger",
       "level": 33,
       "className": "Mage",
-      "race": "High Order Skyborne"
+      "race": "High Order Skyborne",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/228/36154596-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 45387,
+      "xpToNext": 58600,
+      "lastLogin": 1796193542000,
+      "talents": [
+        {
+          "tree": "Arcane",
+          "points": 24
+        }
+      ],
+      "professions": [
+        {
+          "name": "Tailoring",
+          "skill": 106,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Herbalism",
+          "skill": 191,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 225,
+          "max": 225,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 225,
+          "max": 225,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 183,
+          "max": 225,
+          "primary": false
+        }
+      ]
     },
     "Emi Skye": {
       "name": "Emi Skye",
+      "slug": "emi-skye",
       "level": 25,
       "className": "Druid",
-      "race": "High Order Skyborne"
+      "race": "High Order Skyborne",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/91/23127643-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 24383,
+      "xpToNext": 34000,
+      "lastLogin": 1795976968000,
+      "talents": [
+        {
+          "tree": "Balance",
+          "points": 2
+        },
+        {
+          "tree": "Feral Combat",
+          "points": 14
+        }
+      ],
+      "professions": [
+        {
+          "name": "Alchemy",
+          "skill": 113,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Herbalism",
+          "skill": 146,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 66,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 33,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 121,
+          "max": 150,
+          "primary": false
+        }
+      ]
     },
     "Emi Ame": {
       "name": "Emi Ame",
+      "slug": "emi-ame",
       "level": 21,
       "className": "Mage",
-      "race": "Human"
+      "race": "Human",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6796/10/67245578-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 5781,
+      "xpToNext": 25200,
+      "lastLogin": 1796271054000,
+      "talents": [
+        {
+          "tree": "Arcane",
+          "points": 11
+        },
+        {
+          "tree": "Frost",
+          "points": 1
+        }
+      ],
+      "professions": [
+        {
+          "name": "Tailoring",
+          "skill": 65,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Enchanting",
+          "skill": 73,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 67,
+          "max": 150,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 74,
+          "max": 150,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 79,
+          "max": 150,
+          "primary": false
+        }
+      ]
     },
     "Cloudie Skye": {
       "name": "Cloudie Skye",
+      "slug": "cloudie-skye",
       "level": 28,
       "className": "Paladin",
-      "race": "Human"
+      "race": "Human",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6796/51/53447219-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 10270,
+      "xpToNext": 41400,
+      "lastLogin": 1796262813000,
+      "talents": [
+        {
+          "tree": "Protection",
+          "points": 7
+        },
+        {
+          "tree": "Retribution",
+          "points": 12
+        }
+      ],
+      "professions": [
+        {
+          "name": "Enchanting",
+          "skill": 81,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Mining",
+          "skill": 94,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 50,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 1,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 91,
+          "max": 150,
+          "primary": false
+        }
+      ]
     },
     "Cloudie Ame": {
       "name": "Cloudie Ame",
+      "slug": "cloudie-ame",
       "level": 28,
       "className": "Shaman",
-      "race": "Dwarf"
+      "race": "Dwarf",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6796/199/82619079-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 10461,
+      "xpToNext": 41400,
+      "lastLogin": 1796271191000,
+      "talents": [
+        {
+          "tree": "Enhancement",
+          "points": 19
+        }
+      ],
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 111,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Skinning",
+          "skill": 183,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 127,
+          "max": 150,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 99,
+          "max": 150,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 108,
+          "max": 150,
+          "primary": false
+        }
+      ]
     },
     "Conan Sequence": {
       "name": "Conan Sequence",
+      "slug": "conan-sequence",
       "level": 60,
       "className": "Warrior",
-      "race": "Night Elf"
+      "race": "Night Elf",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/48/7112752-avatar.jpg",
+      "guild": "Planckwalkers",
+      "lastLogin": 1796198215000,
+      "talents": [
+        {
+          "tree": "Arms",
+          "points": 5
+        },
+        {
+          "tree": "Fury",
+          "points": 15
+        },
+        {
+          "tree": "Protection",
+          "points": 31
+        }
+      ],
+      "professions": [
+        {
+          "name": "Mining",
+          "skill": 300,
+          "max": 300,
+          "primary": true
+        },
+        {
+          "name": "Blacksmithing",
+          "skill": 250,
+          "max": 300,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 300,
+          "max": 300,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 267,
+          "max": 300,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 260,
+          "max": 300,
+          "primary": false
+        }
+      ]
     },
     "Criticus Maximus": {
       "name": "Criticus Maximus",
+      "slug": "criticus-maximus",
       "level": 25,
       "className": "Shaman",
-      "race": "Dwarf"
+      "race": "Dwarf",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6794/9/1590025-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 3047,
+      "xpToNext": 34000,
+      "lastLogin": 1796270340000,
+      "talents": [
+        {
+          "tree": "Enhancement",
+          "points": 16
+        }
+      ],
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 150,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Skinning",
+          "skill": 166,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 97,
+          "max": 150,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 36,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 79,
+          "max": 150,
+          "primary": false
+        }
+      ]
     },
     "Varrah Frost": {
       "name": "Varrah Frost",
+      "slug": "varrah-frost",
       "level": 51,
       "className": "Mage",
-      "race": "Human"
+      "race": "Human",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/214/25364438-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 6443,
+      "xpToNext": 153900,
+      "lastLogin": 1796024796000,
+      "talents": [
+        {
+          "tree": "Arcane",
+          "points": 2
+        },
+        {
+          "tree": "Frost",
+          "points": 40
+        }
+      ],
+      "professions": [
+        {
+          "name": "Tailoring",
+          "skill": 158,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Herbalism",
+          "skill": 41,
+          "max": 75,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 1,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 1,
+          "max": 75,
+          "primary": false
+        }
+      ]
     },
     "Elroth Galewyn": {
       "name": "Elroth Galewyn",
+      "slug": "elroth-galewyn",
       "level": 33,
       "className": "Rogue",
-      "race": "Human"
+      "race": "Human",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6933/134/13050502-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 17644,
+      "xpToNext": 58600,
+      "lastLogin": 1796281004000,
+      "talents": [
+        {
+          "tree": "Combat",
+          "points": 24
+        }
+      ],
+      "professions": [
+        {
+          "name": "Tailoring",
+          "skill": 125,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Enchanting",
+          "skill": 131,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 56,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 70,
+          "max": 150,
+          "primary": false
+        }
+      ]
     },
     "Darielas Youngfield": {
       "name": "Darielas Youngfield",
+      "slug": "darielas-youngfield",
       "level": 23,
       "className": "Warrior",
-      "race": "Human"
+      "race": "Human",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/6933/187/27515579-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 9247,
+      "xpToNext": 29400,
+      "lastLogin": 1796281200000,
+      "talents": [
+        {
+          "tree": "Protection",
+          "points": 14
+        }
+      ],
+      "professions": [
+        {
+          "name": "Mining",
+          "skill": 118,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Blacksmithing",
+          "skill": 93,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 24,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 21,
+          "max": 75,
+          "primary": false
+        }
+      ]
     },
     "Cheese Weaver": {
       "name": "Cheese Weaver",
+      "slug": "cheese-weaver",
       "level": 18,
       "className": "Warlock",
-      "race": "Gnome"
+      "race": "Gnome",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/115/5266291-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 13576,
+      "xpToNext": 19400,
+      "lastLogin": 1794820911000,
+      "talents": [
+        {
+          "tree": "Affliction",
+          "points": 9
+        }
+      ],
+      "professions": [
+        {
+          "name": "Mining",
+          "skill": 70,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Engineering",
+          "skill": 75,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 75,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 1,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 61,
+          "max": 150,
+          "primary": false
+        }
+      ]
     },
     "Davidd Goggins": {
       "name": "Davidd Goggins",
+      "slug": "davidd-goggins",
       "level": 23,
       "className": "Rogue",
-      "race": "Night Elf"
+      "race": "Night Elf",
+      "avatar": "https://render.worldofwarcraft.com/forever-us/character/167/25000615-avatar.jpg",
+      "guild": "Planckwalkers",
+      "xp": 3600,
+      "xpToNext": 29400,
+      "lastLogin": 1794457341000,
+      "talents": [
+        {
+          "tree": "Assassination",
+          "points": 6
+        },
+        {
+          "tree": "Combat",
+          "points": 8
+        }
+      ],
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 86,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Skinning",
+          "skill": 150,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 5,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 6,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 68,
+          "max": 150,
+          "primary": false
+        }
+      ]
     }
   }
 }

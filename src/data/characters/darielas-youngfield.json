@@ -1,0 +1,383 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/6933/187/27515579-main-raw.png",
+  "items": [
+    {
+      "slot": "SHOULDER",
+      "id": 9817,
+      "name": "Fortified Spaulders of Stamina",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Shoulder",
+      "subclass": "Mail",
+      "armor": "139 Armor",
+      "stats": [
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 48 / 55",
+      "requires": "Requires Level 21",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135038.jpg"
+    },
+    {
+      "slot": "SHIRT",
+      "id": 2575,
+      "name": "Red Linen Shirt",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135029.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 271098,
+      "name": "Golemguard Chest",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Mail",
+      "armor": "178 Armor",
+      "stats": [
+        {
+          "text": "+6 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+60 Bonus Armor",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 71 / 95",
+      "requires": "Requires Level 13",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132624.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 4707,
+      "name": "Lambent Scale Girdle",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Waist",
+      "subclass": "Mail",
+      "armor": "105 Armor",
+      "stats": [
+        {
+          "text": "+5 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 32 / 35",
+      "requires": "Requires Level 21",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132493.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 6087,
+      "name": "Chausses of Westfall",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Legs",
+      "subclass": "Mail",
+      "armor": "173 Armor",
+      "stats": [
+        {
+          "text": "+11 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 61 / 75",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134583.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 3482,
+      "name": "Silvered Bronze Boots",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Feet",
+      "subclass": "Mail",
+      "armor": "128 Armor",
+      "stats": [
+        {
+          "text": "+4 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 32 / 45",
+      "requires": "Requires Level 21",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132535.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 273293,
+      "name": "Bandsaw Wristbands",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Wrist",
+      "subclass": "Mail",
+      "armor": "82 Armor",
+      "stats": [
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [
+        "Equip: Deals 5 to 7 Physical damage every time you block."
+      ],
+      "durability": "Durability 27 / 35",
+      "requires": "Requires Level 16",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132602.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 7606,
+      "name": "Polar Gauntlets",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Hands",
+      "subclass": "Mail",
+      "armor": "109 Armor",
+      "stats": [
+        {
+          "text": "+4 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+2 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 23 / 30",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132938.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 284715,
+      "name": "First Mate Band",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+4 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "set": {
+        "name": "Partners in Crime",
+        "progress": "(1/2)",
+        "effects": [
+          {
+            "text": "(2) Set: Chance on melee swing to become Angry, increasing Strength by 50 for 10 sec.",
+            "active": false
+          },
+          {
+            "text": "(2) Set: +22 Strength.",
+            "active": false
+          }
+        ]
+      },
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 5193,
+      "name": "Cape of the Brotherhood",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "21 Armor",
+      "stats": [
+        {
+          "text": "+5 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+3 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 19",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133760.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 5192,
+      "name": "Thief's Blade",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "One-Hand",
+      "subclass": "Sword",
+      "weapon": {
+        "damage": "17 - 32 Damage",
+        "speed": "Speed 1.70",
+        "dps": "(14.4 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+4 Agility",
+          "bonus": false
+        }
+      ],
+      "spells": [
+        "Equip: Increases the chance your Pick Pocket and Distract abilities are successful by 1%"
+      ],
+      "durability": "Durability 54 / 70",
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135325.jpg"
+    },
+    {
+      "slot": "OFF_HAND",
+      "id": 9816,
+      "name": "Fortified Shield of Stamina",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Off Hand",
+      "subclass": "Shield",
+      "armor": "495 Armor",
+      "stats": [
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 69 / 75",
+      "requires": "Requires Level 20",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134953.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 3040,
+      "name": "Hunter's Muzzle Loader",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Ranged",
+      "subclass": "Gun",
+      "weapon": {
+        "damage": "9 - 18 Damage",
+        "speed": "Speed 1.80",
+        "dps": "(7.5 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+5 Ranged Attack Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 43 / 45",
+      "requires": "Requires Level 14",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135610.jpg"
+    },
+    {
+      "slot": "AMMO",
+      "id": 2519,
+      "name": "Heavy Shot",
+      "quality": "COMMON",
+      "slotName": "Ammo",
+      "subclass": "Bullet",
+      "weapon": {
+        "damage": "Adds 3.5 damage per second",
+        "speed": "",
+        "dps": ""
+      },
+      "stats": [],
+      "spells": [],
+      "requires": "Requires Level 10",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132384.jpg"
+    }
+  ],
+  "stats": {
+    "health": 1328,
+    "power": 100,
+    "powerType": "Rage",
+    "strength": {
+      "base": 51,
+      "effective": 79
+    },
+    "agility": {
+      "base": 37,
+      "effective": 46
+    },
+    "stamina": {
+      "base": 47,
+      "effective": 91
+    },
+    "intellect": {
+      "base": 23,
+      "effective": 23
+    },
+    "spirit": {
+      "base": 27,
+      "effective": 35
+    },
+    "armor": 1582,
+    "defense": 114,
+    "attackPower": 207,
+    "rangedAttackPower": 100,
+    "spellPower": 0,
+    "spellHealing": 0,
+    "manaRegen": 0,
+    "meleeCrit": 6.474,
+    "rangedCrit": 5.274,
+    "spellCrit": 1,
+    "meleeHit": 0,
+    "rangedHit": 0,
+    "spellHit": 0,
+    "dodge": 5.434,
+    "parry": 4.96,
+    "block": 9.96,
+    "mainHand": {
+      "min": 42.135715,
+      "max": 57.135715,
+      "speed": 1.7,
+      "dps": 29.19748
+    },
+    "ranged": {
+      "min": 27.857143,
+      "max": 37.857143
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 0,
+      "nature": 0,
+      "shadow": 0
+    }
+  }
+}

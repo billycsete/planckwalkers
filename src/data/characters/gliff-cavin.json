@@ -1,0 +1,485 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/96/5487712-main-raw.png",
+  "items": [
+    {
+      "slot": "HEAD",
+      "id": 10288,
+      "name": "Sage's Circlet of Spirit",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Head",
+      "subclass": "Cloth",
+      "armor": "36 Armor",
+      "stats": [
+        {
+          "text": "+12 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 45 / 45",
+      "requires": "Requires Level 26",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133693.jpg"
+    },
+    {
+      "slot": "NECK",
+      "id": 10769,
+      "name": "Glowing Eye of Mordresh",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Neck",
+      "stats": [
+        {
+          "text": "+8 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+7 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+20 Spell Healing",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 36",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134335.jpg"
+    },
+    {
+      "slot": "SHOULDER",
+      "id": 19507,
+      "name": "Inquisitor's Shawl",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Shoulder",
+      "subclass": "Cloth",
+      "armor": "46 Armor",
+      "stats": [
+        {
+          "text": "+13 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+7 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+22 Spell Healing",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 50 / 50",
+      "requires": "Requires Level 37",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135058.jpg"
+    },
+    {
+      "slot": "SHIRT",
+      "id": 2575,
+      "name": "Red Linen Shirt",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135029.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 9623,
+      "name": "Civinad Robes",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Cloth",
+      "armor": "54 Armor",
+      "stats": [
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+9 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+26 Spell Healing",
+          "bonus": true
+        },
+        {
+          "text": "+12 Spirit",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Stamina +1 and Armor +8",
+      "spells": [],
+      "durability": "Durability 80 / 80",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132659.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 10771,
+      "name": "Deathmage Sash",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Waist",
+      "subclass": "Cloth",
+      "armor": "33 Armor",
+      "stats": [
+        {
+          "text": "+15 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+7 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 30 / 30",
+      "requires": "Requires Level 36",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132513.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 275023,
+      "name": "Bolder'ok Loincloth",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Legs",
+      "subclass": "Cloth",
+      "armor": "56 Armor",
+      "stats": [
+        {
+          "text": "+9 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+26 Spell Healing",
+          "bonus": true
+        },
+        {
+          "text": "+13 Spirit",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Stamina +4 and Armor +32",
+      "spells": [],
+      "durability": "Durability 65 / 65",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237277.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 287007,
+      "name": "Stretched Footpads",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Feet",
+      "subclass": "Cloth",
+      "armor": "44 Armor",
+      "stats": [
+        {
+          "text": "+13 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+14 Spell Healing",
+          "bonus": true
+        },
+        {
+          "text": "+4 Mana Regeneration per 5 sec",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 40 / 40",
+      "requires": "Requires Level 39",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 9448,
+      "name": "Spidertank Oilrag",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Wrist",
+      "subclass": "Cloth",
+      "armor": "22 Armor",
+      "stats": [
+        {
+          "text": "+3 Mana Regeneration per 5 sec",
+          "bonus": true
+        },
+        {
+          "text": "+9 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 30 / 30",
+      "requires": "Requires Level 29",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133679.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 10019,
+      "name": "Dreamweave Gloves",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Hands",
+      "subclass": "Cloth",
+      "armor": "41 Armor",
+      "stats": [
+        {
+          "text": "+4 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+18 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+7 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 30 / 30",
+      "requires": "Requires Level 40",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132952.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 274295,
+      "name": "Band of Crimson Light",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+6 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+18 Spell Healing",
+          "bonus": true
+        },
+        {
+          "text": "+3 Spell Piercing",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 37",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133367.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 270081,
+      "name": "Purified Ring",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+12 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg"
+    },
+    {
+      "slot": "TRINKET_1",
+      "id": 280766,
+      "name": "Satchel of Potions",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Trinket",
+      "stats": [],
+      "spells": [
+        "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
+      ],
+      "description": "Not every potion is meant for consumption.",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 6901,
+      "name": "Glowing Thresher Cape",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "23 Armor",
+      "stats": [
+        {
+          "text": "+3 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+7 Spell Healing",
+          "bonus": true
+        },
+        {
+          "text": "+8 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 24",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134305.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 7721,
+      "name": "Hand of Righteousness",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Main Hand",
+      "subclass": "Mace",
+      "weapon": {
+        "damage": "37 - 70 Damage",
+        "speed": "Speed 2.70",
+        "dps": "(19.8 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+8 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 90 / 90",
+      "requires": "Requires Level 39",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133039.jpg"
+    },
+    {
+      "slot": "OFF_HAND",
+      "id": 273052,
+      "name": "Ponderous Orb",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Held In Off-hand",
+      "stats": [
+        {
+          "text": "+2 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+4 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+11 Spell Healing",
+          "bonus": true
+        },
+        {
+          "text": "+8 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 30",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134336.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 10766,
+      "name": "Plaguerot Sprig",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Ranged",
+      "subclass": "Wand",
+      "weapon": {
+        "damage": "44 - 82 Nature Damage",
+        "speed": "Speed 1.60",
+        "dps": "(39.4 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+6 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+5 Shadow Resistance",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 65 / 65",
+      "requires": "Requires Level 37",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135465.jpg"
+    }
+  ],
+  "stats": {
+    "health": 1513,
+    "power": 2719,
+    "powerType": "Mana",
+    "strength": {
+      "base": 31,
+      "effective": 31
+    },
+    "agility": {
+      "base": 28,
+      "effective": 28
+    },
+    "stamina": {
+      "base": 41,
+      "effective": 73
+    },
+    "intellect": {
+      "base": 81,
+      "effective": 135
+    },
+    "spirit": {
+      "base": 84,
+      "effective": 152
+    },
+    "armor": 451,
+    "defense": 202,
+    "attackPower": 21,
+    "rangedAttackPower": 0,
+    "spellPower": 126,
+    "spellHealing": 283,
+    "manaRegen": 133,
+    "meleeCrit": 1.07,
+    "rangedCrit": 4.71,
+    "spellCrit": 4.2425,
+    "meleeHit": 1,
+    "rangedHit": 1,
+    "spellHit": 1,
+    "dodge": 4.4300003,
+    "parry": 0,
+    "block": 0,
+    "mainHand": {
+      "min": 41.05,
+      "max": 74.05,
+      "speed": 2.7,
+      "dps": 21.314816
+    },
+    "ranged": {
+      "min": 55,
+      "max": 102.5
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 0,
+      "nature": 0,
+      "shadow": 5
+    }
+  }
+}

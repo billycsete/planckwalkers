@@ -1,0 +1,364 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/110/2096238-main-raw.png",
+  "items": [
+    {
+      "slot": "SHOULDER",
+      "id": 4251,
+      "name": "Hillman's Shoulders",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Shoulder",
+      "subclass": "Leather",
+      "armor": "65 Armor",
+      "stats": [
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 29 / 50",
+      "requires": "Requires Level 21",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135039.jpg"
+    },
+    {
+      "slot": "SHIRT",
+      "id": 154,
+      "name": "Primitive Mantle",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133766.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 2041,
+      "name": "Tunic of Westfall",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Leather",
+      "armor": "92 Armor",
+      "stats": [
+        {
+          "text": "+11 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 64 / 90",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132722.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 279897,
+      "name": "Dusty Belt",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Waist",
+      "subclass": "Leather",
+      "armor": "41 Armor",
+      "stats": [
+        {
+          "text": "+2 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+2 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 7 / 20",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132492.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 270016,
+      "name": "Dreamer's Leggings",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Legs",
+      "subclass": "Leather",
+      "armor": "71 Armor",
+      "stats": [
+        {
+          "text": "+6 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+2 Spell Power",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Stamina +3 and Armor +24",
+      "spells": [],
+      "durability": "Durability 39 / 55",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 277226,
+      "name": "Disjointed Shoes",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Feet",
+      "subclass": "Leather",
+      "armor": "62 Armor",
+      "stats": [
+        {
+          "text": "+12 Attack Power",
+          "bonus": true
+        },
+        {
+          "text": "+5 Spell Power",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Stamina +1 and Armor +8",
+      "spells": [],
+      "durability": "Durability 18 / 40",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132540.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 7281,
+      "name": "Light Leather Bracers",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Wrist",
+      "subclass": "Leather",
+      "armor": "30 Armor",
+      "stats": [
+        {
+          "text": "+1 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+1 Strength",
+          "bonus": false
+        }
+      ],
+      "enchant": "Enchanted: Stamina +3",
+      "spells": [],
+      "durability": "Durability 8 / 20",
+      "requires": "Requires Level 9",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132603.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 4253,
+      "name": "Toughened Leather Gloves",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Hands",
+      "subclass": "Leather",
+      "armor": "61 Armor",
+      "stats": [
+        {
+          "text": "+6 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+6 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+3 Stamina",
+          "bonus": false
+        }
+      ],
+      "enchant": "Enchanted: Stamina +3 and Armor +24",
+      "spells": [],
+      "durability": "Durability 25 / 35",
+      "requires": "Requires Level 22",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132958.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 286737,
+      "name": "Avala's Binding",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+1 Frost Resistance",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133349.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 284715,
+      "name": "First Mate Band",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+4 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "set": {
+        "name": "Partners in Crime",
+        "progress": "(1/2)",
+        "effects": [
+          {
+            "text": "(2) Set: Chance on melee swing to become Angry, increasing Strength by 50 for 10 sec.",
+            "active": false
+          },
+          {
+            "text": "(2) Set: +22 Strength.",
+            "active": false
+          }
+        ]
+      },
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 6604,
+      "name": "Dervish Cape of Fiery Wrath",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Back",
+      "armor": "20 Armor",
+      "stats": [
+        {
+          "text": "+7 Fire Damage",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 21",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133759.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 7230,
+      "name": "Smite's Mighty Hammer",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Two-Hand",
+      "subclass": "Mace",
+      "weapon": {
+        "damage": "55 - 83 Damage",
+        "speed": "Speed 3.50",
+        "dps": "(19.7 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+4 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+11 Strength",
+          "bonus": false
+        }
+      ],
+      "enchant": "Rockbiter 3",
+      "spells": [],
+      "durability": "Durability 67 / 80",
+      "requires": "Requires Level 18",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133046.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 263412,
+      "name": "Totem of Charged Flames",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Relic",
+      "subclass": "Totem",
+      "stats": [],
+      "spells": [
+        "Equip: Reduces the mana cost of Flame Shock and Lightning Bolt by 5 Mana."
+      ],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134919.jpg"
+    }
+  ],
+  "stats": {
+    "health": 1100,
+    "power": 960,
+    "powerType": "Mana",
+    "strength": {
+      "base": 44,
+      "effective": 66
+    },
+    "agility": {
+      "base": 26,
+      "effective": 50
+    },
+    "stamina": {
+      "base": 48,
+      "effective": 76
+    },
+    "intellect": {
+      "base": 41,
+      "effective": 49
+    },
+    "spirit": {
+      "base": 46,
+      "effective": 51
+    },
+    "armor": 598,
+    "defense": 117,
+    "attackPower": 364,
+    "rangedAttackPower": 12,
+    "spellPower": 7,
+    "spellHealing": 7,
+    "manaRegen": 63,
+    "meleeCrit": 11.275,
+    "rangedCrit": 7.3149996,
+    "spellCrit": 9.3678,
+    "meleeHit": 1,
+    "rangedHit": 1,
+    "spellHit": 1,
+    "dodge": 6.235,
+    "parry": 0,
+    "block": 4.6800003,
+    "mainHand": {
+      "min": 146.15,
+      "max": 174.15,
+      "speed": 3.5,
+      "dps": 45.75714
+    },
+    "offHand": {
+      "min": 26.542858,
+      "max": 26.542858,
+      "speed": 2,
+      "dps": 13.271429
+    },
+    "ranged": {
+      "min": 4.0000005,
+      "max": 4.0000005
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 1,
+      "nature": 0,
+      "shadow": 0
+    }
+  }
+}

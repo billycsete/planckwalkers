@@ -1,0 +1,415 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/40/1542184-main-raw.png",
+  "items": [
+    {
+      "slot": "HEAD",
+      "id": 4368,
+      "name": "Flying Tiger Goggles",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Head",
+      "subclass": "Cloth",
+      "armor": "27 Armor",
+      "stats": [
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+4 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 33 / 35",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133149.jpg"
+    },
+    {
+      "slot": "SHOULDER",
+      "id": 4251,
+      "name": "Hillman's Shoulders",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Shoulder",
+      "subclass": "Leather",
+      "armor": "65 Armor",
+      "stats": [
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 47 / 50",
+      "requires": "Requires Level 21",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135039.jpg"
+    },
+    {
+      "slot": "SHIRT",
+      "id": 3342,
+      "name": "Captain Sander's Shirt",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135018.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 10399,
+      "name": "Blackened Defias Armor",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Leather",
+      "armor": "89 Armor",
+      "stats": [
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+4 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+10 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "set": {
+        "name": "Defias Leather",
+        "progress": "(1/5)",
+        "effects": [
+          {
+            "text": "(2) Set: +5 Arcane Resistance.",
+            "active": false
+          },
+          {
+            "text": "(3) Set: +15 Attack Power against Humanoids.",
+            "active": false
+          },
+          {
+            "text": "(4) Set: Grants your melee attacks a 5% chance when striking from behind to hit a vital point, causing the target to Bleed for 70 to 85 Physical damage over 5 sec.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Increased Daggers +1.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 82 / 90",
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132723.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 4249,
+      "name": "Dark Leather Belt",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Waist",
+      "subclass": "Leather",
+      "armor": "48 Armor",
+      "stats": [
+        {
+          "text": "+4 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 29 / 30",
+      "requires": "Requires Level 20",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132492.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 5199,
+      "name": "Smelting Pants",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Legs",
+      "subclass": "Leather",
+      "armor": "76 Armor",
+      "stats": [
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [
+        "Equip: Reduces the crafting time of Smelt Copper, Smelt Tin, Smelt Bronze, and Smelt Silver by 25%."
+      ],
+      "durability": "Durability 59 / 65",
+      "requires": "Requires Level 16",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134582.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 270019,
+      "name": "Loch Walkers",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Feet",
+      "subclass": "Leather",
+      "armor": "58 Armor",
+      "stats": [
+        {
+          "text": "+4 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 39 / 40",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 270015,
+      "name": "Bravo's Armbands",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Wrist",
+      "subclass": "Leather",
+      "armor": "35 Armor",
+      "stats": [
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+3 Strength",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 23 / 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 4253,
+      "name": "Toughened Leather Gloves",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Hands",
+      "subclass": "Leather",
+      "armor": "61 Armor",
+      "stats": [
+        {
+          "text": "+6 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+6 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+3 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 33 / 35",
+      "requires": "Requires Level 22",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132958.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 1449,
+      "name": "Minor Channeling Ring",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+2 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133355.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 271097,
+      "name": "Spiritwraith Drape",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "17 Armor",
+      "stats": [
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+4 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 13",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133764.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 872,
+      "name": "Rockslicer",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Two-Hand",
+      "subclass": "Axe",
+      "weapon": {
+        "damage": "52 - 78 Damage",
+        "speed": "Speed 3.30",
+        "dps": "(19.7 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+7 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+7 Nature Resistance",
+          "bonus": false
+        }
+      ],
+      "spells": [
+        "Use: Slice open and gather from a target Copper, Tin, Silver, or Iron Vein (does not require Mining)."
+      ],
+      "durability": "Durability 78 / 80",
+      "requires": "Requires Level 18",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135419.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 279894,
+      "name": "Calibrated Blunderbuss",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Ranged",
+      "subclass": "Gun",
+      "weapon": {
+        "damage": "15 - 29 Damage",
+        "speed": "Speed 2.30",
+        "dps": "(9.6 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+3 Stamina",
+          "bonus": false
+        }
+      ],
+      "enchant": "Enchanted: Scope (+1 Damage)",
+      "spells": [],
+      "durability": "Durability 47 / 50",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135610.jpg"
+    },
+    {
+      "slot": "AMMO",
+      "id": 8068,
+      "name": "Crafted Heavy Shot",
+      "quality": "COMMON",
+      "slotName": "Ammo",
+      "subclass": "Bullet",
+      "weapon": {
+        "damage": "Adds 4.5 damage per second",
+        "speed": "",
+        "dps": ""
+      },
+      "stats": [],
+      "spells": [],
+      "requires": "Requires Level 15",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132384.jpg"
+    }
+  ],
+  "stats": {
+    "health": 1083,
+    "power": 730,
+    "powerType": "Mana",
+    "strength": {
+      "base": 27,
+      "effective": 47
+    },
+    "agility": {
+      "base": 55,
+      "effective": 78
+    },
+    "stamina": {
+      "base": 39,
+      "effective": 75
+    },
+    "intellect": {
+      "base": 31,
+      "effective": 33
+    },
+    "spirit": {
+      "base": 34,
+      "effective": 53
+    },
+    "armor": 632,
+    "defense": 104,
+    "attackPower": 149,
+    "rangedAttackPower": 180,
+    "spellPower": 5,
+    "spellHealing": 5,
+    "manaRegen": 64,
+    "meleeCrit": 4.2409997,
+    "rangedCrit": 4.601,
+    "spellCrit": 4.8837,
+    "meleeHit": 0,
+    "rangedHit": 0,
+    "spellHit": 0,
+    "dodge": 10.042,
+    "parry": 4.76,
+    "block": 0,
+    "mainHand": {
+      "min": 87.12143,
+      "max": 113.12143,
+      "speed": 3.3,
+      "dps": 30.339828
+    },
+    "offHand": {
+      "min": 11.1428585,
+      "max": 11.1428585,
+      "speed": 2,
+      "dps": 5.5714293
+    },
+    "ranged": {
+      "min": 55.57143,
+      "max": 70.57143
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 0,
+      "nature": 7,
+      "shadow": 0
+    }
+  }
+}

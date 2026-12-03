@@ -1,0 +1,361 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/245/720117-main-raw.png",
+  "items": [
+    {
+      "slot": "SHOULDER",
+      "id": 4314,
+      "name": "Double-Stitched Woolen Shoulders",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Shoulder",
+      "subclass": "Cloth",
+      "armor": "27 Armor",
+      "stats": [
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+4 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 31 / 35",
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135037.jpg"
+    },
+    {
+      "slot": "SHIRT",
+      "id": 271655,
+      "name": "Thendal Apprentice's Shirt",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/7813752.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 5202,
+      "name": "Corsair's Overshirt",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Cloth",
+      "armor": "40 Armor",
+      "stats": [
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+11 Spell Healing",
+          "bonus": true
+        },
+        {
+          "text": "+8 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 68 / 70",
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135012.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 14173,
+      "name": "Buccaneer's Cord of the Owl",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Waist",
+      "subclass": "Cloth",
+      "armor": "19 Armor",
+      "stats": [
+        {
+          "text": "+3 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 16 / 20",
+      "requires": "Requires Level 15",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132511.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 1929,
+      "name": "Silk-threaded Trousers",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Legs",
+      "subclass": "Cloth",
+      "armor": "31 Armor",
+      "stats": [
+        {
+          "text": "+5 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+7 Spell Power",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Stamina +2 and Armor +16",
+      "spells": [],
+      "durability": "Durability 39 / 45",
+      "requires": "Requires Level 13",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134582.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 2583,
+      "name": "Woolen Boots",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Feet",
+      "subclass": "Cloth",
+      "armor": "22 Armor",
+      "stats": [
+        {
+          "text": "+2 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+2 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+2 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 25 / 30",
+      "requires": "Requires Level 14",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132543.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 5315,
+      "name": "Timberland Armguards",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Wrist",
+      "subclass": "Cloth",
+      "armor": "14 Armor",
+      "stats": [
+        {
+          "text": "+2 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+2 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 18 / 20",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132610.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 4318,
+      "name": "Gloves of Meditation",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Hands",
+      "subclass": "Cloth",
+      "armor": "25 Armor",
+      "stats": [
+        {
+          "text": "+5 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+7 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 25 / 25",
+      "requires": "Requires Level 21",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 264908,
+      "name": "Ancient Heirloom",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [],
+      "spells": [],
+      "description": "Deep dents and scratches mar the dull surface of the intricate Kaldorei patterns. Faded but legible script on the inside of the band reads 'With love always, KG'.",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/629694.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 1156,
+      "name": "Lavishly Jeweled Ring",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+6 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+2 Agility",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133351.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 7739,
+      "name": "Timberland Cape",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "16 Armor",
+      "stats": [
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133769.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 2042,
+      "name": "Staff of Westfall",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Two-Hand",
+      "subclass": "Staff",
+      "weapon": {
+        "damage": "36 - 55 Damage",
+        "speed": "Speed 3.00",
+        "dps": "(15.2 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+5 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+6 Spirit",
+          "bonus": true
+        }
+      ],
+      "enchant": "Lesser Flame",
+      "spells": [
+        "Equip: Movement speed increased by 2% in Elwynn Forest, Westfall, Redridge Mountains, and the Deadmines."
+      ],
+      "durability": "Durability 90 / 90",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135147.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 5198,
+      "name": "Cookie's Stirring Rod",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Ranged",
+      "subclass": "Wand",
+      "weapon": {
+        "damage": "20 - 38 Arcane Damage",
+        "speed": "Speed 1.30",
+        "dps": "(22.3 damage per second)"
+      },
+      "stats": [],
+      "spells": [
+        "Equip: Increases your Cooking speed by 25%."
+      ],
+      "durability": "Durability 50 / 50",
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135139.jpg"
+    }
+  ],
+  "stats": {
+    "health": 562,
+    "power": 1140,
+    "powerType": "Mana",
+    "strength": {
+      "base": 20,
+      "effective": 20
+    },
+    "agility": {
+      "base": 28,
+      "effective": 35
+    },
+    "stamina": {
+      "base": 25,
+      "effective": 38
+    },
+    "intellect": {
+      "base": 53,
+      "effective": 69
+    },
+    "spirit": {
+      "base": 44,
+      "effective": 75
+    },
+    "armor": 280,
+    "defense": 91,
+    "attackPower": 10,
+    "rangedAttackPower": 0,
+    "spellPower": 37,
+    "spellHealing": 77,
+    "manaRegen": 78,
+    "meleeCrit": 3.6250002,
+    "rangedCrit": 5.705,
+    "spellCrit": 4.1398997,
+    "meleeHit": 0,
+    "rangedHit": 0,
+    "spellHit": 0,
+    "dodge": 5.265,
+    "parry": 0,
+    "block": 0,
+    "mainHand": {
+      "min": 38.142857,
+      "max": 57.142857,
+      "speed": 2.941,
+      "dps": 16.199543
+    },
+    "offHand": {
+      "min": 1.2142859,
+      "max": 1.2142859,
+      "speed": 1.961,
+      "dps": 0.6192177
+    },
+    "ranged": {
+      "min": 20,
+      "max": 38
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 0,
+      "nature": 0,
+      "shadow": 0
+    }
+  }
+}

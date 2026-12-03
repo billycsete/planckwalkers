@@ -1,0 +1,467 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/6933/134/13050502-main-raw.png",
+  "items": [
+    {
+      "slot": "HEAD",
+      "id": 9859,
+      "name": "Archer's Cap of Arcane Protection",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Head",
+      "subclass": "Leather",
+      "armor": "84 Armor",
+      "stats": [
+        {
+          "text": "+9 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+9 Arcane Resistance",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 48 / 50",
+      "requires": "Requires Level 31",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133117.jpg"
+    },
+    {
+      "slot": "SHOULDER",
+      "id": 5254,
+      "name": "Rugged Spaulders",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Shoulder",
+      "subclass": "Leather",
+      "armor": "67 Armor",
+      "stats": [
+        {
+          "text": "+2 to All Resistances",
+          "bonus": false
+        },
+        {
+          "text": "+2 Fire Resistance",
+          "bonus": false
+        },
+        {
+          "text": "+2 Frost Resistance",
+          "bonus": false
+        },
+        {
+          "text": "+2 Shadow Resistance",
+          "bonus": false
+        },
+        {
+          "text": "+2 Nature Resistance",
+          "bonus": false
+        },
+        {
+          "text": "+2 Arcane Resistance",
+          "bonus": false
+        },
+        {
+          "text": "+20 Bonus Armor",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 48 / 50",
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135039.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 7374,
+      "name": "Dusky Leather Armor",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Chest",
+      "subclass": "Leather",
+      "armor": "102 Armor",
+      "stats": [
+        {
+          "text": "+14 Agility",
+          "bonus": false
+        }
+      ],
+      "enchant": "Enchanted: Intellect +2",
+      "spells": [],
+      "durability": "Durability 79 / 85",
+      "requires": "Requires Level 30",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132718.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 9827,
+      "name": "Scaled Leather Belt of the Bandit",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Waist",
+      "subclass": "Leather",
+      "armor": "53 Armor",
+      "stats": [
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+6 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+7 Attack Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 29 / 30",
+      "requires": "Requires Level 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132498.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 9624,
+      "name": "Triprunner Dungarees",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Legs",
+      "subclass": "Leather",
+      "armor": "101 Armor",
+      "stats": [
+        {
+          "text": "+18 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+3 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+6 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 69 / 75",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134588.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 15142,
+      "name": "Ghostwalker Boots of the Bandit",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Feet",
+      "subclass": "Leather",
+      "armor": "70 Armor",
+      "stats": [
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+8 Attack Power",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Stamina +3",
+      "spells": [],
+      "durability": "Durability 41 / 45",
+      "requires": "Requires Level 30",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132592.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 270032,
+      "name": "Cultist's Armguards",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Wrist",
+      "subclass": "Leather",
+      "armor": "44 Armor",
+      "stats": [
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+10 Attack Power",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Stamina +3",
+      "spells": [],
+      "durability": "Durability 33 / 35",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132611.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 3058,
+      "name": "Forest Leather Gloves",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Hands",
+      "subclass": "Leather",
+      "armor": "53 Armor",
+      "stats": [
+        {
+          "text": "+4 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 30 / 30",
+      "requires": "Requires Level 20",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132955.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 270053,
+      "name": "Ring of Ruin",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+6 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+4 Strength",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133350.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 2933,
+      "name": "Seal of Wrynn",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+4 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+3 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133347.jpg"
+    },
+    {
+      "slot": "TRINKET_1",
+      "id": 280766,
+      "name": "Satchel of Potions",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Trinket",
+      "stats": [],
+      "spells": [
+        "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
+      ],
+      "description": "Not every potion is meant for consumption.",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 15364,
+      "name": "Trickster's Cloak of the Bandit",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Back",
+      "armor": "24 Armor",
+      "stats": [
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+6 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+7 Attack Power",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Armor +20",
+      "spells": [],
+      "requires": "Requires Level 31",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133768.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 6681,
+      "name": "Thornspike",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "One-Hand",
+      "subclass": "Dagger",
+      "weapon": {
+        "damage": "24 - 46 Damage",
+        "speed": "Speed 1.70",
+        "dps": "(20.6 damage per second)"
+      },
+      "stats": [],
+      "enchant": "Instant Poison II (23 |4Charge:Charges;)",
+      "spells": [
+        "Chance on hit: Hurl spikes at the target, dealing 45 Physical damage and jumping to 1 additional nearby enemy. Each jump reduces the damage by 50%."
+      ],
+      "durability": "Durability 59 / 65",
+      "requires": "Requires Level 27",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135646.jpg"
+    },
+    {
+      "slot": "OFF_HAND",
+      "id": 15213,
+      "name": "Mercenary Blade of the Bandit",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "One-Hand",
+      "subclass": "Sword",
+      "weapon": {
+        "damage": "31 - 59 Damage",
+        "speed": "Speed 2.40",
+        "dps": "(18.8 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+2 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+5 Attack Power",
+          "bonus": true
+        }
+      ],
+      "enchant": "Deadly Poison (58 |4Charge:Charges;)",
+      "spells": [],
+      "durability": "Durability 74 / 75",
+      "requires": "Requires Level 31",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135346.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 274160,
+      "name": "Quilrager Throwing Axe",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Thrown",
+      "subclass": "Thrown",
+      "weapon": {
+        "damage": "27 - 51 Damage",
+        "speed": "Speed 1.80",
+        "dps": "(21.7 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+4 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+40 Bonus Armor",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 219 / 240",
+      "requires": "Requires Level 31",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135421.jpg"
+    }
+  ],
+  "stats": {
+    "health": 1780,
+    "power": 100,
+    "powerType": "Energy",
+    "strength": {
+      "base": 47,
+      "effective": 61
+    },
+    "agility": {
+      "base": 71,
+      "effective": 127
+    },
+    "stamina": {
+      "base": 45,
+      "effective": 104
+    },
+    "intellect": {
+      "base": 27,
+      "effective": 33
+    },
+    "spirit": {
+      "base": 33,
+      "effective": 39
+    },
+    "armor": 932,
+    "defense": 159,
+    "attackPower": 271,
+    "rangedAttackPower": 304,
+    "spellPower": 0,
+    "spellHealing": 0,
+    "manaRegen": 0,
+    "meleeCrit": 12.733799,
+    "rangedCrit": 9.1738,
+    "spellCrit": 4,
+    "meleeHit": 3,
+    "rangedHit": 0,
+    "spellHit": 3,
+    "dodge": 17.400301,
+    "parry": 10.76,
+    "block": 0,
+    "mainHand": {
+      "min": 56.907146,
+      "max": 78.90715,
+      "speed": 1.7,
+      "dps": 39.94538
+    },
+    "offHand": {
+      "min": 38.728573,
+      "max": 52.728573,
+      "speed": 2.4,
+      "dps": 19.053572
+    },
+    "ranged": {
+      "min": 66.08572,
+      "max": 90.08572
+    },
+    "resistances": {
+      "arcane": 11,
+      "fire": 2,
+      "frost": 2,
+      "nature": 2,
+      "shadow": 2
+    }
+  }
+}

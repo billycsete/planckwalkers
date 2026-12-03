@@ -1,0 +1,456 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/6794/104/545640-main-raw.png",
+  "items": [
+    {
+      "slot": "HEAD",
+      "id": 252455,
+      "name": "Defender's Leather Helm",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Head",
+      "subclass": "Leather",
+      "armor": "84 Armor",
+      "stats": [
+        {
+          "text": "+12 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+13 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 58 / 60",
+      "requires": "Requires Level 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133135.jpg"
+    },
+    {
+      "slot": "NECK",
+      "id": 270227,
+      "name": "Ephemeral Choker",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Neck",
+      "stats": [
+        {
+          "text": "+5 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 13",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/466975.jpg"
+    },
+    {
+      "slot": "SHOULDER",
+      "id": 4251,
+      "name": "Hillman's Shoulders",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Shoulder",
+      "subclass": "Leather",
+      "armor": "65 Armor",
+      "stats": [
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 50 / 50",
+      "requires": "Requires Level 21",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135039.jpg"
+    },
+    {
+      "slot": "SHIRT",
+      "id": 271668,
+      "name": "Thendal Survivalist's Shirt",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/7813752.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 6473,
+      "name": "Armor of the Fang",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Leather",
+      "armor": "91 Armor",
+      "stats": [
+        {
+          "text": "+3 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+3 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+10 Spirit",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Stamina +2 and Armor +16",
+      "spells": [],
+      "set": {
+        "name": "Embrace of the Viper",
+        "progress": "(3/5)",
+        "effects": [
+          {
+            "text": "Set: +10 Intellect.",
+            "active": true
+          },
+          {
+            "text": "Set: +10 Attack Power.",
+            "active": true
+          },
+          {
+            "text": "(4) Set: Taking damage while at or below 25% health causes you to restore 100 health and mana over 5 sec. This effect can only trigger once every 5 min.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Grants your melee attacks a chance to inflict Dream Venom, stunning the target for 1 sec.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 89 / 90",
+      "requires": "Requires Level 18",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135020.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 10412,
+      "name": "Belt of the Fang",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Waist",
+      "subclass": "Leather",
+      "armor": "49 Armor",
+      "stats": [
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "set": {
+        "name": "Embrace of the Viper",
+        "progress": "(3/5)",
+        "effects": [
+          {
+            "text": "Set: +10 Intellect.",
+            "active": true
+          },
+          {
+            "text": "Set: +10 Attack Power.",
+            "active": true
+          },
+          {
+            "text": "(4) Set: Taking damage while at or below 25% health causes you to restore 100 health and mana over 5 sec. This effect can only trigger once every 5 min.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Grants your melee attacks a chance to inflict Dream Venom, stunning the target for 1 sec.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 30 / 30",
+      "requires": "Requires Level 16",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132519.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 5961,
+      "name": "Dark Leather Pants",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Legs",
+      "subclass": "Leather",
+      "armor": "72 Armor",
+      "stats": [
+        {
+          "text": "+8 Agility",
+          "bonus": false
+        }
+      ],
+      "enchant": "Enchanted: Stamina +3 and Armor +24",
+      "spells": [],
+      "durability": "Durability 54 / 55",
+      "requires": "Requires Level 18",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134589.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 2315,
+      "name": "Gray Leather Boots",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Feet",
+      "subclass": "Leather",
+      "armor": "53 Armor",
+      "stats": [
+        {
+          "text": "+5 Agility",
+          "bonus": false
+        }
+      ],
+      "enchant": "Enchanted: Stamina +3 and Armor +24",
+      "spells": [],
+      "durability": "Durability 34 / 35",
+      "requires": "Requires Level 15",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 15403,
+      "name": "Ridgeback Bracers",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Wrist",
+      "subclass": "Leather",
+      "armor": "33 Armor",
+      "stats": [
+        {
+          "text": "+2 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+2 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 18 / 20",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132609.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 10413,
+      "name": "Gloves of the Fang",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Hands",
+      "subclass": "Leather",
+      "armor": "52 Armor",
+      "stats": [
+        {
+          "text": "+6 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+4 Strength",
+          "bonus": false
+        }
+      ],
+      "enchant": "Enchanted: Stamina +2 and Armor +16",
+      "spells": [],
+      "set": {
+        "name": "Embrace of the Viper",
+        "progress": "(3/5)",
+        "effects": [
+          {
+            "text": "Set: +10 Intellect.",
+            "active": true
+          },
+          {
+            "text": "Set: +10 Attack Power.",
+            "active": true
+          },
+          {
+            "text": "(4) Set: Taking damage while at or below 25% health causes you to restore 100 health and mana over 5 sec. This effect can only trigger once every 5 min.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Grants your melee attacks a chance to inflict Dream Venom, stunning the target for 1 sec.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 30 / 30",
+      "requires": "Requires Level 14",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132952.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 264908,
+      "name": "Ancient Heirloom",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [],
+      "spells": [],
+      "description": "Deep dents and scratches mar the dull surface of the intricate Kaldorei patterns. Faded but legible script on the inside of the band reads 'With love always, KG'.",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/629694.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 1156,
+      "name": "Lavishly Jeweled Ring",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+6 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+2 Agility",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133351.jpg"
+    },
+    {
+      "slot": "TRINKET_1",
+      "id": 273298,
+      "name": "Lookie's Spyglass",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Trinket",
+      "stats": [
+        {
+          "text": "+1 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [
+        "Use: Allows you to look far into the distance."
+      ],
+      "requires": "Requires Level 18",
+      "description": "Mmmrrgglumg Cookie grgl mrg mllgrgrm. -Lookie, Former Ship Lookout",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134440.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 6629,
+      "name": "Sporid Cape",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "20 Armor",
+      "stats": [
+        {
+          "text": "+6 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [
+        "Equip: When struck in combat, inflicts 1 Nature damage to the attacker."
+      ],
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133769.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 5187,
+      "name": "Rhahk'Zor's Hammer",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Two-Hand",
+      "subclass": "Mace",
+      "weapon": {
+        "damage": "47 - 71 Damage",
+        "speed": "Speed 3.20",
+        "dps": "(18.4 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+8 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+8 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 75 / 75",
+      "requires": "Requires Level 16",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133046.jpg"
+    }
+  ],
+  "stats": {
+    "health": 1329,
+    "power": 1354,
+    "powerType": "Mana",
+    "strength": {
+      "base": 33,
+      "effective": 52
+    },
+    "agility": {
+      "base": 37,
+      "effective": 61
+    },
+    "stamina": {
+      "base": 36,
+      "effective": 85
+    },
+    "intellect": {
+      "base": 52,
+      "effective": 75
+    },
+    "spirit": {
+      "base": 48,
+      "effective": 69
+    },
+    "armor": 721,
+    "defense": 124,
+    "attackPower": 94,
+    "rangedAttackPower": 10,
+    "spellPower": 8,
+    "spellHealing": 8,
+    "manaRegen": 74,
+    "meleeCrit": 6.1525,
+    "rangedCrit": 2.0725,
+    "spellCrit": 4.92,
+    "meleeHit": 0,
+    "rangedHit": 0,
+    "spellHit": 0,
+    "dodge": 10.912498,
+    "parry": 0,
+    "block": 0,
+    "mainHand": {
+      "min": 68.48572,
+      "max": 92.48572,
+      "speed": 3.137,
+      "dps": 25.656906
+    },
+    "offHand": {
+      "min": 7.2142863,
+      "max": 7.2142863,
+      "speed": 1.961,
+      "dps": 3.6788814
+    },
+    "ranged": {
+      "min": 3.2857144,
+      "max": 3.2857144
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 0,
+      "nature": 0,
+      "shadow": 0
+    }
+  }
+}

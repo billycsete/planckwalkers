@@ -1,0 +1,481 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/214/25364438-main-raw.png",
+  "items": [
+    {
+      "slot": "HEAD",
+      "id": 270099,
+      "name": "Magister Cowl",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Head",
+      "subclass": "Cloth",
+      "armor": "57 Armor",
+      "stats": [
+        {
+          "text": "+8 Mana Regeneration per 5 sec",
+          "bonus": true
+        },
+        {
+          "text": "+18 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 31 / 50",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133111.jpg"
+    },
+    {
+      "slot": "NECK",
+      "id": 279850,
+      "name": "Curio-Adorned Necklace",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Neck",
+      "stats": [
+        {
+          "text": "+9 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+7 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133291.jpg"
+    },
+    {
+      "slot": "SHOULDER",
+      "id": 4140,
+      "name": "Palm Frond Mantle",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Shoulder",
+      "subclass": "Cloth",
+      "armor": "34 Armor",
+      "stats": [
+        {
+          "text": "+7 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+6 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 28 / 45",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135037.jpg"
+    },
+    {
+      "slot": "SHIRT",
+      "id": 2575,
+      "name": "Red Linen Shirt",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135029.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 17775,
+      "name": "Acumen Robes",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Cloth",
+      "armor": "64 Armor",
+      "stats": [
+        {
+          "text": "+15 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+14 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 41 / 70",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132690.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 17755,
+      "name": "Satyrmane Sash",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Waist",
+      "subclass": "Cloth",
+      "armor": "40 Armor",
+      "stats": [
+        {
+          "text": "+10 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+14 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+10 Shadow Resistance",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 20 / 30",
+      "requires": "Requires Level 45",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132513.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 270036,
+      "name": "Magistrate's Pantaloons",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Legs",
+      "subclass": "Cloth",
+      "armor": "41 Armor",
+      "stats": [
+        {
+          "text": "+13 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+7 Spell Power",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Spell Power +4 and Armor +24",
+      "spells": [],
+      "durability": "Durability 39 / 65",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134594.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 20641,
+      "name": "Southsea Mojo Boots",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Feet",
+      "subclass": "Cloth",
+      "armor": "41 Armor",
+      "stats": [
+        {
+          "text": "+11 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+8 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 24 / 35",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 11469,
+      "name": "Bloodband Bracers",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Wrist",
+      "subclass": "Cloth",
+      "armor": "27 Armor",
+      "stats": [
+        {
+          "text": "+9 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 12 / 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132612.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 9390,
+      "name": "Revelosh's Gloves of the Elder",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Hands",
+      "subclass": "Cloth",
+      "armor": "38 Armor",
+      "stats": [
+        {
+          "text": "+13 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+7 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+7 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 19 / 30",
+      "requires": "Requires Level 37",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132951.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 17768,
+      "name": "Woodseed Hoop",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+10 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+6 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133360.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 11985,
+      "name": "Cerulean Ring of the Elder",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+6 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 30",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133350.jpg"
+    },
+    {
+      "slot": "TRINKET_1",
+      "id": 274641,
+      "name": "Theka's Last Breath",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Trinket",
+      "stats": [
+        {
+          "text": "+6 Mana Regeneration per 5 sec",
+          "bonus": true
+        }
+      ],
+      "spells": [
+        "Use: Transform all enemies within 10 yds into scarabs, slowing movement speed by 45% for 10 sec. Qiraji and Silithid targets are stunned for 5 sec. (7 Min Cooldown)"
+      ],
+      "requires": "Requires Level 42",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134457.jpg"
+    },
+    {
+      "slot": "TRINKET_2",
+      "id": 270276,
+      "name": "Cleansed Vilebranch Icon",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Trinket",
+      "stats": [
+        {
+          "text": "+7 Critical Strike",
+          "bonus": true
+        }
+      ],
+      "spells": [
+        "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+      ],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133791.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 279855,
+      "name": "Torn Cultist Cloak",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "30 Armor",
+      "stats": [
+        {
+          "text": "+7 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+3 Mana Regeneration per 5 sec",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133771.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 18082,
+      "name": "Zum'rah's Vexing Cane",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Two-Hand",
+      "subclass": "Staff",
+      "weapon": {
+        "damage": "67 - 101 Damage",
+        "speed": "Speed 2.70",
+        "dps": "(31.1 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+10 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+10 Stamina",
+          "bonus": false
+        }
+      ],
+      "enchant": "Quickening",
+      "spells": [
+        "Equip: Chance on harmful spell cast to summon a Zombie Troll of Zum'rah for 20 sec."
+      ],
+      "durability": "Durability 65 / 100",
+      "requires": "Requires Level 43",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135147.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 274655,
+      "name": "Peacekeeper Wand",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Ranged",
+      "subclass": "Wand",
+      "weapon": {
+        "damage": "60 - 113 Shadow Damage",
+        "speed": "Speed 1.90",
+        "dps": "(45.5 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+3 Mana Regeneration per 5 sec",
+          "bonus": true
+        },
+        {
+          "text": "+4 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 43 / 65",
+      "requires": "Requires Level 43",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135475.jpg"
+    },
+    {
+      "slot": "TABARD",
+      "id": 275042,
+      "name": "Farholde Keep Tabard",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Tabard",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/7941422.jpg"
+    }
+  ],
+  "stats": {
+    "health": 1378,
+    "power": 4149,
+    "powerType": "Mana",
+    "strength": {
+      "base": 28,
+      "effective": 28
+    },
+    "agility": {
+      "base": 32,
+      "effective": 32
+    },
+    "stamina": {
+      "base": 40,
+      "effective": 57
+    },
+    "intellect": {
+      "base": 104,
+      "effective": 224
+    },
+    "spirit": {
+      "base": 100,
+      "effective": 138
+    },
+    "armor": 460,
+    "defense": 241,
+    "attackPower": 18,
+    "rangedAttackPower": 0,
+    "spellPower": 173,
+    "spellHealing": 173,
+    "manaRegen": 137,
+    "meleeCrit": 1.7816001,
+    "rangedCrit": 6.1816,
+    "spellCrit": 6.3368,
+    "meleeHit": 0,
+    "rangedHit": 0,
+    "spellHit": 6,
+    "dodge": 4.4416,
+    "parry": 0,
+    "block": 0,
+    "mainHand": {
+      "min": 70.47143,
+      "max": 104.47143,
+      "speed": 2.7,
+      "dps": 32.396824
+    },
+    "offHand": {
+      "min": 1.7857144,
+      "max": 1.7857144,
+      "speed": 2,
+      "dps": 0.8928572
+    },
+    "ranged": {
+      "min": 75,
+      "max": 141.25
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 0,
+      "nature": 0,
+      "shadow": 10
+    }
+  }
+}
