@@ -29,8 +29,9 @@
   - Hosanna Littlefaith
 - **Pat**
   - Dreizig Lightsworn
-- **Phil**
+- **Paul**
   - Cresentia Skylance
+- **Phil**
   - Canhas Cheeseburger
 - **Reyn**
   - Emi Skye
