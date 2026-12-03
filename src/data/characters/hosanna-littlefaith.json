@@ -1,0 +1,194 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/59/32375867-main-raw.png",
+  "items": [
+    {
+      "slot": "SHIRT",
+      "id": 53,
+      "name": "Neophyte's Shirt",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135005.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 3216,
+      "name": "Warm Winter Robe",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Cloth",
+      "armor": "18 Armor",
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 43 / 45",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132682.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 1431,
+      "name": "Patchwork Pants",
+      "quality": "POOR",
+      "slotName": "Legs",
+      "subclass": "Cloth",
+      "armor": "12 Armor",
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 30 / 30",
+      "requires": "Requires Level 3",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134591.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 1374,
+      "name": "Frayed Shoes",
+      "quality": "POOR",
+      "slotName": "Feet",
+      "subclass": "Cloth",
+      "armor": "5 Armor",
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 18 / 18",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132543.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 3641,
+      "name": "Journeyman's Bracers",
+      "quality": "COMMON",
+      "slotName": "Wrist",
+      "subclass": "Cloth",
+      "armor": "7 Armor",
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 14 / 14",
+      "requires": "Requires Level 3",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132602.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 10550,
+      "name": "Wooly Mittens",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Hands",
+      "subclass": "Cloth",
+      "armor": "13 Armor",
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 16 / 16",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132936.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 286737,
+      "name": "Avala's Binding",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+1 Frost Resistance",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133349.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 2905,
+      "name": "Goat Fur Cloak",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "9 Armor",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133763.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 2048,
+      "name": "Anvilmar Hammer",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Main Hand",
+      "subclass": "Mace",
+      "weapon": {
+        "damage": "3 - 6 Damage",
+        "speed": "Speed 2.10",
+        "dps": "(2.1 damage per second)"
+      },
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 30 / 30",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133057.jpg"
+    }
+  ],
+  "stats": {
+    "health": 192,
+    "power": 514,
+    "powerType": "Mana",
+    "strength": {
+      "base": 17,
+      "effective": 17
+    },
+    "agility": {
+      "base": 25,
+      "effective": 25
+    },
+    "stamina": {
+      "base": 23,
+      "effective": 23
+    },
+    "intellect": {
+      "base": 37,
+      "effective": 37
+    },
+    "spirit": {
+      "base": 35,
+      "effective": 35
+    },
+    "armor": 114,
+    "defense": 46,
+    "attackPower": 7,
+    "rangedAttackPower": 0,
+    "spellPower": 0,
+    "spellHealing": 0,
+    "manaRegen": 43,
+    "meleeCrit": 4.3925,
+    "rangedCrit": 3.1125,
+    "spellCrit": 5.1179004,
+    "meleeHit": 0,
+    "rangedHit": 0,
+    "spellHit": 0,
+    "dodge": 4.9124994,
+    "parry": 0,
+    "block": 0,
+    "mainHand": {
+      "min": 4.05,
+      "max": 7.05,
+      "speed": 2.1,
+      "dps": 2.6428573
+    },
+    "offHand": {
+      "min": 1,
+      "max": 1,
+      "speed": 2,
+      "dps": 0.5
+    },
+    "ranged": {
+      "min": 1,
+      "max": 1
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 1,
+      "nature": 0,
+      "shadow": 0
+    }
+  }
+}

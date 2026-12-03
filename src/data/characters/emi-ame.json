@@ -1,0 +1,332 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/6796/10/67245578-main-raw.png",
+  "items": [
+    {
+      "slot": "CHEST",
+      "id": 270261,
+      "name": "Robes of the Disgraced Thane",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Cloth",
+      "armor": "35 Armor",
+      "stats": [
+        {
+          "text": "+8 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+4 Spirit",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Stamina +2",
+      "spells": [],
+      "durability": "Durability 35 / 65",
+      "requires": "Requires Level 13",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132650.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 253885,
+      "name": "Novice Arcanist's Sash",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Waist",
+      "subclass": "Cloth",
+      "armor": "17 Armor",
+      "stats": [
+        {
+          "text": "+3 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+3 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+4 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 6 / 20",
+      "requires": "Requires Level 10",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236919.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 4309,
+      "name": "Handstitched Linen Britches",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Legs",
+      "subclass": "Cloth",
+      "armor": "23 Armor",
+      "stats": [
+        {
+          "text": "+2 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+2 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 1 / 40",
+      "requires": "Requires Level 9",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134587.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 14129,
+      "name": "Ritual Sandals of Spirit",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Feet",
+      "subclass": "Cloth",
+      "armor": "23 Armor",
+      "stats": [
+        {
+          "text": "+5 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 12 / 30",
+      "requires": "Requires Level 15",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132537.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 4308,
+      "name": "Green Linen Bracers",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Wrist",
+      "subclass": "Cloth",
+      "armor": "10 Armor",
+      "stats": [
+        {
+          "text": "+1 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 7 / 16",
+      "requires": "Requires Level 7",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132611.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 286979,
+      "name": "Rotmender's Gloves",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Hands",
+      "subclass": "Cloth",
+      "armor": "25 Armor",
+      "stats": [
+        {
+          "text": "+3 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+8 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "set": {
+        "name": "Rotmender's Raiment",
+        "progress": "(1/5)",
+        "effects": [
+          {
+            "text": "(2) Set: +5 Shadow Resistance.",
+            "active": false
+          },
+          {
+            "text": "(3) Set: +10 Intellect.",
+            "active": false
+          },
+          {
+            "text": "(4) Set: When your Mana falls below 15%, restore 200 Mana over 10 sec. Restores twice as much Mana in Haunted and Wasteland areas. May only occur once every 5 min.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Grants your healing spells a chance to heal for an additional 40 Health every 3 sec for 15 sec.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 11 / 20",
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132956.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 279867,
+      "name": "Slain Baron's Signet",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+3 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+1 Defense",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133361.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 2580,
+      "name": "Reinforced Linen Cape",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Back",
+      "armor": "11 Armor",
+      "stats": [
+        {
+          "text": "+1 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 7",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133759.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 271095,
+      "name": "Fang of Magmatus",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Main Hand",
+      "subclass": "Dagger",
+      "weapon": {
+        "damage": "9 - 18 Damage",
+        "speed": "Speed 1.70",
+        "dps": "(7.9 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+4 Intellect",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 30 / 45",
+      "requires": "Requires Level 13",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133723.jpg"
+    },
+    {
+      "slot": "OFF_HAND",
+      "id": 5611,
+      "name": "Tear of Grief",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Held In Off-hand",
+      "stats": [
+        {
+          "text": "+5 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "-3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134797.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 279896,
+      "name": "Deepblaze",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Ranged",
+      "subclass": "Wand",
+      "weapon": {
+        "damage": "22 - 41 Fire Damage",
+        "speed": "Speed 1.70",
+        "dps": "(18.5 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+3 Fire Resistance",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 25 / 45",
+      "description": "The Great Forge burns within it still.",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135473.jpg"
+    }
+  ],
+  "stats": {
+    "health": 502,
+    "power": 1095,
+    "powerType": "Mana",
+    "strength": {
+      "base": 23,
+      "effective": 23
+    },
+    "agility": {
+      "base": 24,
+      "effective": 24
+    },
+    "stamina": {
+      "base": 26,
+      "effective": 34
+    },
+    "intellect": {
+      "base": 49,
+      "effective": 66
+    },
+    "spirit": {
+      "base": 47,
+      "effective": 68
+    },
+    "armor": 192,
+    "defense": 89,
+    "attackPower": 13,
+    "rangedAttackPower": 0,
+    "spellPower": 33,
+    "spellHealing": 33,
+    "manaRegen": 73,
+    "meleeCrit": 2.0800002,
+    "rangedCrit": 5.68,
+    "spellCrit": 4.9686,
+    "meleeHit": 0,
+    "rangedHit": 0,
+    "spellHit": 2,
+    "dodge": 4.3600006,
+    "parry": 0,
+    "block": 0,
+    "mainHand": {
+      "min": 10.578571,
+      "max": 19.578571,
+      "speed": 1.7,
+      "dps": 8.869747
+    },
+    "ranged": {
+      "min": 27.5,
+      "max": 51.25
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 3,
+      "frost": 0,
+      "nature": 0,
+      "shadow": 0
+    }
+  }
+}

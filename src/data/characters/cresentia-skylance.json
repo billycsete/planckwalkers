@@ -1,0 +1,439 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/6929/223/36384223-main-raw.png",
+  "items": [
+    {
+      "slot": "HEAD",
+      "id": 252504,
+      "name": "Brawler's Leather Hood",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Head",
+      "subclass": "Leather",
+      "armor": "76 Armor",
+      "stats": [
+        {
+          "text": "+8 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+10 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 50 / 50",
+      "requires": "Requires Level 20",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133133.jpg"
+    },
+    {
+      "slot": "NECK",
+      "id": 281290,
+      "name": "Replica Crescent Necklace",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Neck",
+      "stats": [
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "description": "A cheap imitation of a sentimental necklace. With the original returned, this gift has been given meaning of its own.",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133298.jpg"
+    },
+    {
+      "slot": "SHOULDER",
+      "id": 270044,
+      "name": "Darkshire Shoulderguards",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Shoulder",
+      "subclass": "Leather",
+      "armor": "76 Armor",
+      "stats": [
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+7 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 50 / 50",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135039.jpg"
+    },
+    {
+      "slot": "SHIRT",
+      "id": 3342,
+      "name": "Captain Sander's Shirt",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135018.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 252508,
+      "name": "Brawler's Leather Tunic",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Leather",
+      "armor": "98 Armor",
+      "stats": [
+        {
+          "text": "+8 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+6 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+6 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spirit",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Stamina +3 and Armor +24",
+      "spells": [],
+      "durability": "Durability 95 / 95",
+      "requires": "Requires Level 22",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132717.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 6719,
+      "name": "Windborne Belt",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Waist",
+      "subclass": "Leather",
+      "armor": "53 Armor",
+      "stats": [
+        {
+          "text": "+6 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 30 / 30",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132504.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 252516,
+      "name": "Brawler's Leather Legguards",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Legs",
+      "subclass": "Leather",
+      "armor": "90 Armor",
+      "stats": [
+        {
+          "text": "+9 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+7 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+6 Spirit",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Stamina +3 and Armor +24",
+      "spells": [],
+      "durability": "Durability 75 / 75",
+      "requires": "Requires Level 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134644.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 10402,
+      "name": "Blackened Defias Boots",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Feet",
+      "subclass": "Leather",
+      "armor": "59 Armor",
+      "stats": [
+        {
+          "text": "+6 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        }
+      ],
+      "enchant": "Enchanted: Stamina +3 and Armor +24",
+      "spells": [],
+      "set": {
+        "name": "Defias Leather",
+        "progress": "(1/5)",
+        "effects": [
+          {
+            "text": "(2) Set: +5 Arcane Resistance.",
+            "active": false
+          },
+          {
+            "text": "(3) Set: +15 Attack Power against Humanoids.",
+            "active": false
+          },
+          {
+            "text": "(4) Set: Grants your melee attacks a 5% chance when striking from behind to hit a vital point, causing the target to Bleed for 70 to 85 Physical damage over 5 sec.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Increased Daggers +1.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 40 / 40",
+      "requires": "Requires Level 15",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 4049,
+      "name": "Emblazoned Bracers",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Wrist",
+      "subclass": "Leather",
+      "armor": "40 Armor",
+      "stats": [
+        {
+          "text": "+2 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 30 / 30",
+      "requires": "Requires Level 23",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132612.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 720,
+      "name": "Brawler Gloves",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Hands",
+      "subclass": "Leather",
+      "armor": "62 Armor",
+      "stats": [
+        {
+          "text": "+8 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        }
+      ],
+      "enchant": "Enchanted: Stamina +3 and Armor +24",
+      "spells": [],
+      "durability": "Durability 35 / 35",
+      "requires": "Requires Level 23",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 270053,
+      "name": "Ring of Ruin",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+6 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+4 Strength",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133350.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 282283,
+      "name": "Malignant Root",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+8 Attack Power",
+          "bonus": true
+        },
+        {
+          "text": "+4 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/1769008.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 281319,
+      "name": "Golem War Cloak",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "24 Armor",
+      "stats": [
+        {
+          "text": "+6 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+72 Bonus Armor",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133772.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 270049,
+      "name": "Mavoris's Warstaff",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Two-Hand",
+      "subclass": "Staff",
+      "weapon": {
+        "damage": "38 - 57 Damage",
+        "speed": "Speed 2.20",
+        "dps": "(21.6 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+11 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+3 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 85 / 85",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135147.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 263411,
+      "name": "Idol of Shifting Tides",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Relic",
+      "subclass": "Idol",
+      "stats": [],
+      "spells": [
+        "Equip: Reduces the mana cost of shapeshifting spells by 40."
+      ],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134914.jpg"
+    }
+  ],
+  "stats": {
+    "health": 1963,
+    "power": 1429,
+    "powerType": "Mana",
+    "strength": {
+      "base": 38,
+      "effective": 80
+    },
+    "agility": {
+      "base": 43,
+      "effective": 89
+    },
+    "stamina": {
+      "base": 42,
+      "effective": 115
+    },
+    "intellect": {
+      "base": 62,
+      "effective": 67
+    },
+    "spirit": {
+      "base": 60,
+      "effective": 81
+    },
+    "armor": 924,
+    "defense": 164,
+    "attackPower": 148,
+    "rangedAttackPower": 8,
+    "spellPower": 4,
+    "spellHealing": 4,
+    "manaRegen": 81,
+    "meleeCrit": 2.5093005,
+    "rangedCrit": 1.7093003,
+    "spellCrit": 3.9037998,
+    "meleeHit": 0,
+    "rangedHit": 0,
+    "spellHit": 0,
+    "dodge": 12.109299,
+    "parry": 0,
+    "block": 0,
+    "mainHand": {
+      "min": 61.257145,
+      "max": 80.25714,
+      "speed": 2.157,
+      "dps": 32.803493
+    },
+    "offHand": {
+      "min": 11.071429,
+      "max": 11.071429,
+      "speed": 1.961,
+      "dps": 5.6458077
+    },
+    "ranged": {
+      "min": 2.257143,
+      "max": 2.257143
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 0,
+      "nature": 0,
+      "shadow": 0
+    }
+  }
+}

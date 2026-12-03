@@ -1,0 +1,248 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/25/29059609-main-raw.png",
+  "items": [
+    {
+      "slot": "SHIRT",
+      "id": 148,
+      "name": "Rugged Trapper's Shirt",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135005.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 1425,
+      "name": "Worn Leather Vest",
+      "quality": "POOR",
+      "slotName": "Chest",
+      "subclass": "Leather",
+      "armor": "46 Armor",
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 16 / 55",
+      "requires": "Requires Level 4",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135009.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 1369,
+      "name": "Ragged Leather Belt",
+      "quality": "POOR",
+      "slotName": "Waist",
+      "subclass": "Leather",
+      "armor": "18 Armor",
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 5 / 16",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132513.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 61,
+      "name": "Dwarven Leather Pants",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Legs",
+      "subclass": "Leather",
+      "armor": "29 Armor",
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 11 / 35",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134706.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 281322,
+      "name": "Frosthowl's Footwarmers",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Feet",
+      "subclass": "Leather",
+      "armor": "34 Armor",
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 17 / 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132537.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 3373,
+      "name": "Patchwork Bracers",
+      "quality": "POOR",
+      "slotName": "Wrist",
+      "subclass": "Cloth",
+      "armor": "7 Armor",
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 10 / 16",
+      "requires": "Requires Level 4",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 1965,
+      "name": "White Wolf Gloves",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Hands",
+      "subclass": "Leather",
+      "armor": "39 Armor",
+      "stats": [
+        {
+          "text": "+2 Agility",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 13 / 20",
+      "requires": "Requires Level 7",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 286737,
+      "name": "Avala's Binding",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+1 Frost Resistance",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133349.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 2905,
+      "name": "Goat Fur Cloak",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "9 Armor",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133763.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 1011,
+      "name": "Sharp Axe",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Main Hand",
+      "subclass": "Axe",
+      "weapon": {
+        "damage": "6 - 11 Damage",
+        "speed": "Speed 2.60",
+        "dps": "(3.3 damage per second)"
+      },
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 23 / 35",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132395.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 2774,
+      "name": "Rust-covered Blunderbuss",
+      "quality": "POOR",
+      "slotName": "Ranged",
+      "subclass": "Gun",
+      "weapon": {
+        "damage": "3 - 6 Damage",
+        "speed": "Speed 2.40",
+        "dps": "(1.9 damage per second)"
+      },
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 13 / 30",
+      "requires": "Requires Level 2",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135612.jpg"
+    },
+    {
+      "slot": "AMMO",
+      "id": 2516,
+      "name": "Light Shot",
+      "quality": "COMMON",
+      "slotName": "Ammo",
+      "subclass": "Bullet",
+      "weapon": {
+        "damage": "Adds 1.5 damage per second",
+        "speed": "",
+        "dps": ""
+      },
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132384.jpg"
+    }
+  ],
+  "stats": {
+    "health": 266,
+    "power": 315,
+    "powerType": "Mana",
+    "strength": {
+      "base": 26,
+      "effective": 26
+    },
+    "agility": {
+      "base": 31,
+      "effective": 33
+    },
+    "stamina": {
+      "base": 33,
+      "effective": 33
+    },
+    "intellect": {
+      "base": 24,
+      "effective": 24
+    },
+    "spirit": {
+      "base": 26,
+      "effective": 26
+    },
+    "armor": 248,
+    "defense": 48,
+    "attackPower": 61,
+    "rangedAttackPower": 68,
+    "spellPower": 0,
+    "spellHealing": 0,
+    "manaRegen": 32,
+    "meleeCrit": 4.1383004,
+    "rangedCrit": 4.3783,
+    "spellCrit": 4.9440002,
+    "meleeHit": 1,
+    "rangedHit": 1,
+    "spellHit": 1,
+    "dodge": 8.639899,
+    "parry": 4.7200003,
+    "block": 0,
+    "mainHand": {
+      "min": 17.328571,
+      "max": 22.328571,
+      "speed": 2.6,
+      "dps": 7.626374
+    },
+    "offHand": {
+      "min": 4.8571434,
+      "max": 4.8571434,
+      "speed": 2,
+      "dps": 2.4285717
+    },
+    "ranged": {
+      "min": 18.657145,
+      "max": 21.657145
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 1,
+      "nature": 0,
+      "shadow": 0
+    }
+  }
+}

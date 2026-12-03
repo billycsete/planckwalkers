@@ -1,0 +1,569 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/6921/125/923005-main-raw.png",
+  "items": [
+    {
+      "slot": "HEAD",
+      "id": 16720,
+      "name": "Wildheart Cowl",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Head",
+      "subclass": "Leather",
+      "armor": "141 Armor",
+      "stats": [
+        {
+          "text": "+20 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+6 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+10 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+15 Spell Healing",
+          "bonus": true
+        },
+        {
+          "text": "+20 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "set": {
+        "name": "Wildheart Raiment",
+        "progress": "(1/8)",
+        "effects": [
+          {
+            "text": "(2) Set: +8 All Resistances.",
+            "active": false
+          },
+          {
+            "text": "(3) Set: Increases damage and healing done by magical spells and effects by up to 18.",
+            "active": false
+          },
+          {
+            "text": "(3) Set: +30 Attack Power.",
+            "active": false
+          },
+          {
+            "text": "(4) Set: When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
+            "active": false
+          },
+          {
+            "text": "(6) Set: Restores 8 mana per 5 sec.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 60 / 60",
+      "requires": "Requires Level 57",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133129.jpg"
+    },
+    {
+      "slot": "NECK",
+      "id": 12024,
+      "name": "Vanadium Talisman of the Gorilla",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Neck",
+      "stats": [
+        {
+          "text": "+8 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+8 Strength",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 45",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133294.jpg"
+    },
+    {
+      "slot": "SHOULDER",
+      "id": 18720,
+      "name": "Shroud of the Nathrezim",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Shoulder",
+      "subclass": "Cloth",
+      "armor": "67 Armor",
+      "stats": [
+        {
+          "text": "+16 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+14 Critical Strike",
+          "bonus": true
+        },
+        {
+          "text": "+7 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+8 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 50 / 50",
+      "requires": "Requires Level 58",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135054.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 274639,
+      "name": "Sacrificial Chain Vest",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Mail",
+      "armor": "284 Armor",
+      "stats": [
+        {
+          "text": "+6 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+34 Attack Power",
+          "bonus": true
+        },
+        {
+          "text": "+16 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 120 / 120",
+      "requires": "Requires Level 42",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132747.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 16723,
+      "name": "Lightforge Belt",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Waist",
+      "subclass": "Plate",
+      "armor": "341 Armor",
+      "stats": [
+        {
+          "text": "+15 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+10 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+9 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+5 Hit",
+          "bonus": true
+        },
+        {
+          "text": "+7 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "set": {
+        "name": "Lightforge Armor",
+        "progress": "(3/8)",
+        "effects": [
+          {
+            "text": "Set: +8 All Resistances.",
+            "active": true
+          },
+          {
+            "text": "Set: Increases damage and healing done by magical spells and effects by up to 18.",
+            "active": true
+          },
+          {
+            "text": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+            "active": false
+          },
+          {
+            "text": "(6) Set: Restores 8 mana per 5 sec.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 45 / 45",
+      "requires": "Requires Level 53",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132500.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 10273,
+      "name": "Masterwork Legplates of the Gorilla",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Legs",
+      "subclass": "Mail",
+      "armor": "299 Armor",
+      "stats": [
+        {
+          "text": "+19 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+19 Strength",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 75 / 75",
+      "requires": "Requires Level 59",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 16725,
+      "name": "Lightforge Boots",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Feet",
+      "subclass": "Plate",
+      "armor": "424 Armor",
+      "stats": [
+        {
+          "text": "+11 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+18 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+9 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "set": {
+        "name": "Lightforge Armor",
+        "progress": "(3/8)",
+        "effects": [
+          {
+            "text": "Set: +8 All Resistances.",
+            "active": true
+          },
+          {
+            "text": "Set: Increases damage and healing done by magical spells and effects by up to 18.",
+            "active": true
+          },
+          {
+            "text": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+            "active": false
+          },
+          {
+            "text": "(6) Set: Restores 8 mana per 5 sec.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 65 / 65",
+      "requires": "Requires Level 54",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132584.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 13951,
+      "name": "Vigorsteel Vambraces",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Wrist",
+      "subclass": "Plate",
+      "armor": "283 Armor",
+      "stats": [
+        {
+          "text": "+7 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+17 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+3 Hit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 45 / 45",
+      "requires": "Requires Level 57",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132617.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 16724,
+      "name": "Lightforge Gauntlets",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Hands",
+      "subclass": "Plate",
+      "armor": "386 Armor",
+      "stats": [
+        {
+          "text": "+5 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+14 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+9 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+14 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "set": {
+        "name": "Lightforge Armor",
+        "progress": "(3/8)",
+        "effects": [
+          {
+            "text": "Set: +8 All Resistances.",
+            "active": true
+          },
+          {
+            "text": "Set: Increases damage and healing done by magical spells and effects by up to 18.",
+            "active": true
+          },
+          {
+            "text": "(4) Set: When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec.",
+            "active": false
+          },
+          {
+            "text": "(5) Set: Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+            "active": false
+          },
+          {
+            "text": "(6) Set: Restores 8 mana per 5 sec.",
+            "active": false
+          }
+        ]
+      },
+      "durability": "Durability 45 / 45",
+      "requires": "Requires Level 54",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132953.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 276734,
+      "name": "Wrex's Pinky Ring",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+11 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+9 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+9 Health Per 5 Sec.",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 47",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133406.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 11975,
+      "name": "Topaz Ring of the Boar",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+8 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+8 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 44",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133349.jpg"
+    },
+    {
+      "slot": "TRINKET_1",
+      "id": 12846,
+      "name": "Argent Dawn Commission",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Trinket",
+      "stats": [],
+      "spells": [],
+      "description": "Equipping this badge is an indication of service to the Argent Dawn.",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133440.jpg"
+    },
+    {
+      "slot": "TRINKET_2",
+      "id": 13382,
+      "name": "Cannonball Runner",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Trinket",
+      "stats": [
+        {
+          "text": "+5 Hit",
+          "bonus": true
+        }
+      ],
+      "spells": [
+        "Use: Summons a Scarlet Cannon that fires at targets, dealing 90 to 148 Holy damage. This effect deals 2 times as much damage to Undead enemies. (5 Min Cooldown)"
+      ],
+      "requires": "Requires Level 56",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133712.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 13122,
+      "name": "Dark Phantom Cape",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Back",
+      "armor": "39 Armor",
+      "stats": [
+        {
+          "text": "+15 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+6 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 50",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133773.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 13983,
+      "name": "Gravestone War Axe",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Two-Hand",
+      "subclass": "Axe",
+      "weapon": {
+        "damage": "144 - 217 Damage",
+        "speed": "Speed 3.40",
+        "dps": "(53.1 damage per second)"
+      },
+      "stats": [],
+      "spells": [
+        "Chance on hit: Diseases target enemy for 42 Nature damage every 3 sec for 12 sec."
+      ],
+      "durability": "Durability 100 / 100",
+      "requires": "Requires Level 57",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135579.jpg"
+    }
+  ],
+  "stats": {
+    "health": 3681,
+    "power": 3842,
+    "powerType": "Mana",
+    "strength": {
+      "base": 105,
+      "effective": 199
+    },
+    "agility": {
+      "base": 65,
+      "effective": 98
+    },
+    "stamina": {
+      "base": 100,
+      "effective": 172
+    },
+    "intellect": {
+      "base": 70,
+      "effective": 174
+    },
+    "spirit": {
+      "base": 75,
+      "effective": 171
+    },
+    "armor": 2460,
+    "defense": 299,
+    "attackPower": 592,
+    "rangedAttackPower": 34,
+    "spellPower": 141,
+    "spellHealing": 47,
+    "manaRegen": 138,
+    "meleeCrit": 13.6188,
+    "rangedCrit": 8.7388,
+    "spellCrit": 14.405799,
+    "meleeHit": 4.3,
+    "rangedHit": 4.3,
+    "spellHit": 4.3,
+    "dodge": 5.6188,
+    "parry": 4.96,
+    "block": 4.96,
+    "mainHand": {
+      "min": 305.0377,
+      "max": 382.4177,
+      "speed": 3.4,
+      "dps": 101.096375
+    },
+    "offHand": {
+      "min": 45.352856,
+      "max": 45.352856,
+      "speed": 2,
+      "dps": 22.676428
+    },
+    "ranged": {
+      "min": 9.8125725,
+      "max": 9.8125725
+    },
+    "resistances": {
+      "arcane": 8,
+      "fire": 8,
+      "frost": 8,
+      "nature": 8,
+      "shadow": 8
+    }
+  }
+}

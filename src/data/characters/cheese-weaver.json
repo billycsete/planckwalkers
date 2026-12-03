@@ -1,0 +1,284 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/115/5266291-main-raw.png",
+  "items": [
+    {
+      "slot": "SHIRT",
+      "id": 6097,
+      "name": "Acolyte's Shirt",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135005.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 270000,
+      "name": "Apprentice Wizard's Gown",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Cloth",
+      "armor": "25 Armor",
+      "stats": [
+        {
+          "text": "+2 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+2 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 33 / 50",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132665.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 4663,
+      "name": "Journeyman's Belt",
+      "quality": "COMMON",
+      "slotName": "Waist",
+      "subclass": "Cloth",
+      "armor": "9 Armor",
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 16 / 16",
+      "requires": "Requires Level 4",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132493.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 10549,
+      "name": "Rancher's Trousers",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Legs",
+      "subclass": "Cloth",
+      "armor": "20 Armor",
+      "stats": [
+        {
+          "text": "+1 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+1 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 30 / 35",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134593.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 860,
+      "name": "Cavalier's Boots",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Feet",
+      "subclass": "Cloth",
+      "armor": "16 Armor",
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 24 / 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 281256,
+      "name": "Repurposed Hair Band",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Wrist",
+      "subclass": "Cloth",
+      "armor": "15 Armor",
+      "stats": [
+        {
+          "text": "+2 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+2 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 18 / 20",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132603.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 280096,
+      "name": "Tomb Robber's Gloves",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Hands",
+      "subclass": "Cloth",
+      "armor": "19 Armor",
+      "stats": [
+        {
+          "text": "+2 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+1 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 20 / 20",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132952.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 286737,
+      "name": "Avala's Binding",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+1 Frost Resistance",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133349.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 4701,
+      "name": "Inscribed Cloak",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Back",
+      "armor": "15 Armor",
+      "stats": [
+        {
+          "text": "+2 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 11",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133763.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 15397,
+      "name": "Oakthrush Staff",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Two-Hand",
+      "subclass": "Staff",
+      "weapon": {
+        "damage": "16 - 24 Damage",
+        "speed": "Speed 2.80",
+        "dps": "(7.1 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+2 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+2 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 50 / 50",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135145.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 279896,
+      "name": "Deepblaze",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Ranged",
+      "subclass": "Wand",
+      "weapon": {
+        "damage": "22 - 41 Fire Damage",
+        "speed": "Speed 1.70",
+        "dps": "(18.5 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+3 Fire Resistance",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 34 / 45",
+      "description": "The Great Forge burns within it still.",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135473.jpg"
+    }
+  ],
+  "stats": {
+    "health": 349,
+    "power": 874,
+    "powerType": "Mana",
+    "strength": {
+      "base": 20,
+      "effective": 20
+    },
+    "agility": {
+      "base": 29,
+      "effective": 29
+    },
+    "stamina": {
+      "base": 29,
+      "effective": 34
+    },
+    "intellect": {
+      "base": 44,
+      "effective": 52
+    },
+    "spirit": {
+      "base": 42,
+      "effective": 45
+    },
+    "armor": 177,
+    "defense": 77,
+    "attackPower": 10,
+    "rangedAttackPower": 0,
+    "spellPower": 9,
+    "spellHealing": 9,
+    "manaRegen": 56,
+    "meleeCrit": 1.7019,
+    "rangedCrit": 5.2219,
+    "spellCrit": 4.82,
+    "meleeHit": 4,
+    "rangedHit": 4,
+    "spellHit": 4,
+    "dodge": 4.7019,
+    "parry": 0,
+    "block": 0,
+    "mainHand": {
+      "min": 18,
+      "max": 26,
+      "speed": 2.8,
+      "dps": 7.857143
+    },
+    "offHand": {
+      "min": 1.2142859,
+      "max": 1.2142859,
+      "speed": 2,
+      "dps": 0.6071429
+    },
+    "ranged": {
+      "min": 22,
+      "max": 41
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 3,
+      "frost": 1,
+      "nature": 0,
+      "shadow": 0
+    }
+  }
+}

@@ -1,30 +1,13 @@
 import { Castle } from 'lucide-react'
 import { useEffect, useRef, useState, type PointerEvent } from 'react'
-import druidIcon from '../assets/class-icons/druid_claws.png'
-import hunterIcon from '../assets/class-icons/hunter_bow.png'
-import mageIcon from '../assets/class-icons/mage_staff.png'
-import paladinIcon from '../assets/class-icons/paladin_hammer.png'
-import priestIcon from '../assets/class-icons/priest_staff.png'
-import rogueIcon from '../assets/class-icons/rogue_poison_daggers.png'
-import shamanIcon from '../assets/class-icons/shaman_totem.png'
-import warlockIcon from '../assets/class-icons/warlock_demon_hand.png'
-import warriorIcon from '../assets/class-icons/warrior_sword.png'
-import { checkpoints, formatDate, keyDates } from '../data/plan.ts'
-import { levelEffort } from '../data/xp.ts'
+import CharacterCard from '../components/CharacterCard.tsx'
+import CharacterSheet from '../components/CharacterSheet.tsx'
+import ClassIcon from '../components/ClassIcon.tsx'
+import type { CharacterFile, CharacterSummary } from '../data/character-types.ts'
 import characterData from '../data/characters.json'
-import { roster, type CharacterClass } from '../data/roster.ts'
-
-const classIcons: Record<string, string> & Record<CharacterClass, string> = {
-  Warrior: warriorIcon,
-  Druid: druidIcon,
-  Paladin: paladinIcon,
-  Priest: priestIcon,
-  Hunter: hunterIcon,
-  Rogue: rogueIcon,
-  Mage: mageIcon,
-  Shaman: shamanIcon,
-  Warlock: warlockIcon,
-}
+import { checkpoints, formatDate, keyDates } from '../data/plan.ts'
+import { roster } from '../data/roster.ts'
+import { levelEffort } from '../data/xp.ts'
 
 const DAY_MS = 86_400_000
 const DAY_WIDTH = 14
@@ -103,33 +86,18 @@ const eventTones: Record<string, string> = {
 }
 
 // What scripts/fetch-characters.ts found in the WoW Forever API, keyed by the roster's "Name Surname"
-type FoundCharacter = { name: string; level: number; className: string; race: string }
-const found: Record<string, FoundCharacter | undefined> = characterData.characters
+const found: Record<string, CharacterSummary | undefined> = (characterData as CharacterFile).characters
 
 // Each person with the characters the lookup found, lowest level first so higher ones draw on top
 const people = roster.map((person) => ({
   ...person,
   found: person.characters
     .map((fullName) => found[fullName])
-    .filter((c): c is FoundCharacter => !!c)
+    .filter((c): c is CharacterSummary => !!c)
     .sort((a, b) => a.level - b.level),
 }))
 
-function ClassIcon({ className, size }: { className: string; size: string }) {
-  const icon = classIcons[className]
-  return icon ? (
-    <img src={icon} alt="" className={`${size} drop-shadow-[0_2px_4px_rgb(0_0_0/0.5)]`} draggable={false} />
-  ) : (
-    // A class the icon set doesn't cover yet
-    <div
-      className={`${size} grid place-items-center rounded-full border border-dashed border-base-content/30 font-bold text-base-content/50`}
-    >
-      ?
-    </div>
-  )
-}
-
-function ClassBadge({ character }: { character: FoundCharacter }) {
+function ClassBadge({ character }: { character: CharacterSummary }) {
   return (
     <div className="relative size-11">
       <ClassIcon className={character.className} size="size-full" />
@@ -141,18 +109,8 @@ function ClassBadge({ character }: { character: FoundCharacter }) {
 export default function Timeline() {
   const scrollerRef = useRef<HTMLDivElement>(null)
   const drag = useRef<{ x: number; scrollLeft: number } | null>(null)
-  // The character whose tooltip a tap pinned open; hover works on its own
-  const [pinned, setPinned] = useState<string | null>(null)
-
-  // A tap anywhere outside a character icon closes the pinned tooltip
-  useEffect(() => {
-    if (!pinned) return
-    const close = (e: globalThis.PointerEvent) => {
-      if (!(e.target as Element).closest('[data-character]')) setPinned(null)
-    }
-    document.addEventListener('pointerdown', close)
-    return () => document.removeEventListener('pointerdown', close)
-  }, [pinned])
+  // The character whose sheet is open; hovering an icon shows the shorter card on its own
+  const [sheet, setSheet] = useState<CharacterSummary | null>(null)
 
   // Scroll so the given day sits just right of the sticky name column
   const scrollToDay = (day: number) => {
@@ -190,7 +148,7 @@ export default function Timeline() {
       </header>
       <div className="card overflow-hidden border border-base-content/10 bg-base-100">
         <div className="flex flex-wrap items-center gap-2 border-b border-base-content/10 px-4 py-3">
-          <span className="mr-auto text-sm text-base-content/60">Drag or scroll sideways · hover a level for its dungeons</span>
+          <span className="mr-auto text-sm text-base-content/60">Drag or scroll sideways · hover a dungeon for its runs · click a character for their gear</span>
           <button type="button" className="btn btn-ghost btn-xs" onClick={() => scrollToDay(today)}>
             Today
           </button>
@@ -385,39 +343,27 @@ export default function Timeline() {
                     className={`relative border-t border-base-content/10 ${i % 2 ? 'bg-base-200/40' : ''}`}
                     style={{ height: CHARACTER_ROW }}
                   >
-                    {person.found.map((character) => {
-                      const open = pinned === character.name
-                      return (
-                        // Placed where the plan expects their level, so ahead of the today line means ahead of pace.
-                        // Hovered or pinned icons lift above a neighbor at a similar level.
-                        <div
-                          key={character.name}
-                          data-character
-                          className={`tooltip tooltip-right absolute top-1/2 -translate-x-1/2 -translate-y-1/2 hover:z-30 ${open ? 'tooltip-open z-30' : 'z-10'}`}
-                          style={{ left: dayX(expectedDay(character.level)) }}
-                        >
-                          <div className="tooltip-content flex items-center gap-3 p-3 text-left text-xs">
-                            <ClassIcon className={character.className} size="size-10 shrink-0" />
-                            <div>
-                              <p className="font-semibold">{character.name}</p>
-                              <p>Level {character.level}</p>
-                              <p className="opacity-70">
-                                {character.race} {character.className}
-                              </p>
-                            </div>
-                          </div>
-                          <button
-                            type="button"
-                            className="rounded-full"
-                            aria-label={`${character.name}, level ${character.level} ${character.race} ${character.className}`}
-                            aria-expanded={open}
-                            onClick={() => setPinned(open ? null : character.name)}
-                          >
-                            <ClassBadge character={character} />
-                          </button>
+                    {person.found.map((character) => (
+                      // Placed where the plan expects their level, so ahead of the today line means ahead of pace.
+                      // A hovered icon lifts above a neighbor at a similar level.
+                      <div
+                        key={character.name}
+                        className="tooltip tooltip-right absolute top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 hover:z-30"
+                        style={{ left: dayX(expectedDay(character.level)) }}
+                      >
+                        <div className="tooltip-content p-3">
+                          <CharacterCard character={character} />
                         </div>
-                      )
-                    })}
+                        <button
+                          type="button"
+                          className="rounded-full"
+                          aria-label={`${character.name}, level ${character.level} ${character.race} ${character.className}: open character sheet`}
+                          onClick={() => setSheet(character)}
+                        >
+                          <ClassBadge character={character} />
+                        </button>
+                      </div>
+                    ))}
                   </div>
                 ))}
               </div>
@@ -438,6 +384,7 @@ export default function Timeline() {
           </div>
         </div>
       </div>
+      <CharacterSheet character={sheet} onClose={() => setSheet(null)} />
     </section>
   )
 }

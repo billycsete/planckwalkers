@@ -1,0 +1,505 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/6794/35/2837027-main-raw.png",
+  "items": [
+    {
+      "slot": "HEAD",
+      "id": 275028,
+      "name": "Twilight Mine Light",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Head",
+      "subclass": "Cloth",
+      "armor": "48 Armor",
+      "stats": [
+        {
+          "text": "+12 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+13 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+4 Mining Skill",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 45 / 45",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133161.jpg"
+    },
+    {
+      "slot": "NECK",
+      "id": 7746,
+      "name": "Explorers' League Commendation",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Neck",
+      "stats": [
+        {
+          "text": "+9 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+9 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133434.jpg"
+    },
+    {
+      "slot": "SHOULDER",
+      "id": 7684,
+      "name": "Bloodmage Mantle",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Shoulder",
+      "subclass": "Cloth",
+      "armor": "38 Armor",
+      "stats": [
+        {
+          "text": "+9 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+9 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+9 Health Per 5 Sec.",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 50 / 50",
+      "requires": "Requires Level 30",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135036.jpg"
+    },
+    {
+      "slot": "SHIRT",
+      "id": 6097,
+      "name": "Acolyte's Shirt",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135005.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 10762,
+      "name": "Robes of the Lich",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Cloth",
+      "armor": "62 Armor",
+      "stats": [
+        {
+          "text": "+20 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+14 Frost Damage",
+          "bonus": true
+        },
+        {
+          "text": "+14 Shadow Damage",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Spell Power +4 and Armor +24",
+      "spells": [],
+      "durability": "Durability 80 / 80",
+      "requires": "Requires Level 38",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132658.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 274605,
+      "name": "Briny Sash",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Waist",
+      "subclass": "Cloth",
+      "armor": "33 Armor",
+      "stats": [
+        {
+          "text": "+9 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+9 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+26 Spell Healing",
+          "bonus": true
+        },
+        {
+          "text": "+30 Bonus Armor",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 30 / 30",
+      "requires": "Requires Level 35",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132496.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 279878,
+      "name": "Apprentice Sorcerer's Slacks",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Legs",
+      "subclass": "Cloth",
+      "armor": "52 Armor",
+      "stats": [
+        {
+          "text": "+9 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+8 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+17 Spirit",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Stamina +4 and Armor +32",
+      "spells": [],
+      "durability": "Durability 65 / 65",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134590.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 273024,
+      "name": "Glinteye Slippers",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Feet",
+      "subclass": "Cloth",
+      "armor": "33 Armor",
+      "stats": [
+        {
+          "text": "+9 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+7 Spell Power",
+          "bonus": true
+        },
+        {
+          "text": "+6 Spirit",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Spell Power +4 and Armor +24",
+      "spells": [],
+      "durability": "Durability 40 / 40",
+      "requires": "Requires Level 26",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 254019,
+      "name": "Earthen Silk Cuffs",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Wrist",
+      "subclass": "Cloth",
+      "armor": "23 Armor",
+      "stats": [
+        {
+          "text": "+4 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+10 Spell Healing",
+          "bonus": true
+        },
+        {
+          "text": "+5 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 25 / 25",
+      "requires": "Requires Level 35",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132608.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 273034,
+      "name": "Ephemeral Grips",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Hands",
+      "subclass": "Cloth",
+      "armor": "31 Armor",
+      "stats": [
+        {
+          "text": "+7 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+9 Shadow Damage",
+          "bonus": true
+        },
+        {
+          "text": "+9 Arcane Damage",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Spell Power +4 and Armor +24",
+      "spells": [],
+      "durability": "Durability 30 / 30",
+      "requires": "Requires Level 27",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132958.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 270081,
+      "name": "Purified Ring",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+12 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 278019,
+      "name": "Apology Ring",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+6 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+4 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133344.jpg"
+    },
+    {
+      "slot": "TRINKET_1",
+      "id": 273840,
+      "name": "Cursed Murloc Eye",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Trinket",
+      "stats": [],
+      "spells": [
+        "Equip: Spells and attacks deal 2 Shadow damage. Deals 4 times as much damage to Murlocs."
+      ],
+      "requires": "Requires Level 24",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136155.jpg"
+    },
+    {
+      "slot": "TRINKET_2",
+      "id": 3456,
+      "name": "Dog Whistle",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Trinket",
+      "stats": [
+        {
+          "text": "+5 Shadow Resistance",
+          "bonus": false
+        }
+      ],
+      "spells": [
+        "Use: Summons a tracking hound that will protect you for 3 min. (10 Min Cooldown)"
+      ],
+      "requires": "Requires Level 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132161.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 277206,
+      "name": "Brilliant Cloak",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "27 Armor",
+      "stats": [
+        {
+          "text": "+5 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+6 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133768.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 274998,
+      "name": "Shadowlight Athame",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Main Hand",
+      "subclass": "Dagger",
+      "weapon": {
+        "damage": "25 - 48 Damage",
+        "speed": "Speed 1.80",
+        "dps": "(20.3 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+5 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+9 Stamina",
+          "bonus": false
+        }
+      ],
+      "enchant": "Spellstone 1",
+      "spells": [],
+      "durability": "Durability 65 / 65",
+      "requires": "Requires Level 40",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135656.jpg"
+    },
+    {
+      "slot": "OFF_HAND",
+      "id": 10770,
+      "name": "Mordresh's Lifeless Skull",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Held In Off-hand",
+      "stats": [
+        {
+          "text": "+5 Spirit",
+          "bonus": true
+        },
+        {
+          "text": "+16 Shadow Damage",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 36",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133729.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 277256,
+      "name": "Dudd's Second-Favorite Wand",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Ranged",
+      "subclass": "Wand",
+      "weapon": {
+        "damage": "37 - 70 Fire Damage",
+        "speed": "Speed 1.50",
+        "dps": "(35.7 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+5 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+1 Mana Regeneration per 5 sec",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 55 / 55",
+      "requires": "Requires Level 40",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135463.jpg"
+    }
+  ],
+  "stats": {
+    "health": 2563,
+    "power": 3138,
+    "powerType": "Mana",
+    "strength": {
+      "base": 32,
+      "effective": 32
+    },
+    "agility": {
+      "base": 44,
+      "effective": 44
+    },
+    "stamina": {
+      "base": 50,
+      "effective": 134
+    },
+    "intellect": {
+      "base": 86,
+      "effective": 147
+    },
+    "spirit": {
+      "base": 86,
+      "effective": 128
+    },
+    "armor": 569,
+    "defense": 210,
+    "attackPower": 22,
+    "rangedAttackPower": 0,
+    "spellPower": 129,
+    "spellHealing": 144,
+    "manaRegen": 112,
+    "meleeCrit": 3.03,
+    "rangedCrit": 3.87,
+    "spellCrit": 4.9928,
+    "meleeHit": 5,
+    "rangedHit": 5,
+    "spellHit": 5,
+    "dodge": 3.9499998,
+    "parry": 0,
+    "block": 0,
+    "mainHand": {
+      "min": 27.828571,
+      "max": 50.82857,
+      "speed": 1.8,
+      "dps": 21.849207
+    },
+    "ranged": {
+      "min": 37,
+      "max": 70
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 0,
+      "nature": 0,
+      "shadow": 5
+    }
+  }
+}

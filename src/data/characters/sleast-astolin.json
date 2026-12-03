@@ -1,0 +1,251 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/188/14976444-main-raw.png",
+  "items": [
+    {
+      "slot": "SHIRT",
+      "id": 148,
+      "name": "Rugged Trapper's Shirt",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135005.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 6085,
+      "name": "Footman Tunic",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Leather",
+      "armor": "65 Armor",
+      "stats": [
+        {
+          "text": "+1 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+2 Stamina",
+          "bonus": false
+        }
+      ],
+      "enchant": "Enchanted: Stamina +1 and Armor +8",
+      "spells": [],
+      "durability": "Durability 47 / 60",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132724.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 2122,
+      "name": "Cracked Leather Belt",
+      "quality": "COMMON",
+      "slotName": "Waist",
+      "subclass": "Leather",
+      "armor": "19 Armor",
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 13 / 16",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132515.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 2962,
+      "name": "Burnt Leather Breeches",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Legs",
+      "subclass": "Leather",
+      "armor": "48 Armor",
+      "stats": [
+        {
+          "text": "+1 Agility",
+          "bonus": false
+        }
+      ],
+      "enchant": "Enchanted: Stamina +1 and Armor +8",
+      "spells": [],
+      "durability": "Durability 33 / 40",
+      "requires": "Requires Level 5",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 6518,
+      "name": "Pioneer Boots",
+      "quality": "COMMON",
+      "slotName": "Feet",
+      "subclass": "Leather",
+      "armor": "38 Armor",
+      "stats": [],
+      "enchant": "Enchanted: Stamina +1 and Armor +8",
+      "spells": [],
+      "durability": "Durability 24 / 30",
+      "requires": "Requires Level 6",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132542.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 9752,
+      "name": "Nomad Bands",
+      "quality": "COMMON",
+      "slotName": "Wrist",
+      "subclass": "Leather",
+      "armor": "26 Armor",
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 17 / 20",
+      "requires": "Requires Level 7",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132611.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 1359,
+      "name": "Lion-stamped Gloves",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Hands",
+      "subclass": "Leather",
+      "armor": "28 Armor",
+      "stats": [],
+      "enchant": "Enchanted: Stamina +1 and Armor +8",
+      "spells": [],
+      "durability": "Durability 16 / 18",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 9754,
+      "name": "Nomad Cloak",
+      "quality": "COMMON",
+      "slotName": "Back",
+      "armor": "10 Armor",
+      "stats": [],
+      "spells": [],
+      "requires": "Requires Level 6",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133769.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 4840,
+      "name": "Long Bayonet",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "One-Hand",
+      "subclass": "Dagger",
+      "weapon": {
+        "damage": "5 - 10 Damage",
+        "speed": "Speed 1.70",
+        "dps": "(4.4 damage per second)"
+      },
+      "stats": [],
+      "spells": [],
+      "durability": "Durability 22 / 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135641.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 276685,
+      "name": "Militia Bow",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Ranged",
+      "subclass": "Bow",
+      "weapon": {
+        "damage": "8 - 16 Damage",
+        "speed": "Speed 2.10",
+        "dps": "(5.7 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+1 Agility",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 35 / 40",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135490.jpg"
+    },
+    {
+      "slot": "AMMO",
+      "id": 2515,
+      "name": "Sharp Arrow",
+      "quality": "COMMON",
+      "slotName": "Ammo",
+      "subclass": "Arrow",
+      "weapon": {
+        "damage": "Adds 3.5 damage per second",
+        "speed": "",
+        "dps": ""
+      },
+      "stats": [],
+      "spells": [],
+      "requires": "Requires Level 10",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132382.jpg"
+    }
+  ],
+  "stats": {
+    "health": 320,
+    "power": 376,
+    "powerType": "Mana",
+    "strength": {
+      "base": 25,
+      "effective": 25
+    },
+    "agility": {
+      "base": 38,
+      "effective": 41
+    },
+    "stamina": {
+      "base": 31,
+      "effective": 37
+    },
+    "intellect": {
+      "base": 26,
+      "effective": 26
+    },
+    "spirit": {
+      "base": 28,
+      "effective": 30
+    },
+    "armor": 348,
+    "defense": 56,
+    "attackPower": 72,
+    "rangedAttackPower": 88,
+    "spellPower": 0,
+    "spellHealing": 0,
+    "manaRegen": 37,
+    "meleeCrit": 5.1767,
+    "rangedCrit": 5.3767004,
+    "spellCrit": 5.9,
+    "meleeHit": 0,
+    "rangedHit": 0,
+    "spellHit": 0,
+    "dodge": 8.5534,
+    "parry": 5.6400003,
+    "block": 0,
+    "mainHand": {
+      "min": 13.742858,
+      "max": 18.742859,
+      "speed": 1.7,
+      "dps": 9.554623
+    },
+    "offHand": {
+      "min": 5.6428576,
+      "max": 5.6428576,
+      "speed": 2,
+      "dps": 2.8214288
+    },
+    "ranged": {
+      "min": 24.2,
+      "max": 33.2
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 0,
+      "nature": 0,
+      "shadow": 0
+    }
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/228/36154596-main-raw.png",
+  "items": [
+    {
+      "slot": "HEAD",
+      "id": 10289,
+      "name": "Durable Hat of Stamina",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Head",
+      "subclass": "Cloth",
+      "armor": "36 Armor",
+      "stats": [
+        {
+          "text": "+12 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 45 / 45",
+      "requires": "Requires Level 27",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133117.jpg"
+    },
+    {
+      "slot": "NECK",
+      "id": 270227,
+      "name": "Ephemeral Choker",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Neck",
+      "stats": [
+        {
+          "text": "+5 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 13",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/466975.jpg"
+    },
+    {
+      "slot": "SHOULDER",
+      "id": 12998,
+      "name": "Magician's Mantle",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Shoulder",
+      "subclass": "Cloth",
+      "armor": "32 Armor",
+      "stats": [
+        {
+          "text": "+9 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 45 / 45",
+      "requires": "Requires Level 20",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135044.jpg"
+    },
+    {
+      "slot": "SHIRT",
+      "id": 273815,
+      "name": "Airy Windseeker's Shirt",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/7813757.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 9516,
+      "name": "Astral Knot Blouse",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Cloth",
+      "armor": "44 Armor",
+      "stats": [
+        {
+          "text": "+9 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+6 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 69 / 70",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135015.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 11936,
+      "name": "Relic Hunter Belt",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Waist",
+      "subclass": "Cloth",
+      "armor": "19 Armor",
+      "stats": [
+        {
+          "text": "+4 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+2 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+2 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 20 / 20",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132512.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 2954,
+      "name": "Night Watch Pantaloons",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Legs",
+      "subclass": "Cloth",
+      "armor": "39 Armor",
+      "stats": [
+        {
+          "text": "+8 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+9 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 55 / 55",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134588.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 277218,
+      "name": "Incinerator's Boots",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Feet",
+      "subclass": "Cloth",
+      "armor": "29 Armor",
+      "stats": [
+        {
+          "text": "+6 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+3 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 34 / 35",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 6613,
+      "name": "Sage's Bracers of the Prophet",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Wrist",
+      "subclass": "Cloth",
+      "armor": "18 Armor",
+      "stats": [
+        {
+          "text": "+4 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+1 Spell Damage",
+          "bonus": true
+        },
+        {
+          "text": "+4 Spell Healing",
+          "bonus": true
+        },
+        {
+          "text": "+2 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 25 / 25",
+      "requires": "Requires Level 23",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132610.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 7106,
+      "name": "Zodiac Gloves",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Hands",
+      "subclass": "Cloth",
+      "armor": "28 Armor",
+      "stats": [
+        {
+          "text": "+4 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+7 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 25 / 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132954.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 2043,
+      "name": "Ring of Forlorn Spirits",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+2 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+8 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 1449,
+      "name": "Minor Channeling Ring",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+2 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+5 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133355.jpg"
+    },
+    {
+      "slot": "TRINKET_1",
+      "id": 273298,
+      "name": "Lookie's Spyglass",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Trinket",
+      "stats": [
+        {
+          "text": "+1 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [
+        "Use: Allows you to look far into the distance."
+      ],
+      "requires": "Requires Level 18",
+      "description": "Mmmrrgglumg Cookie grgl mrg mllgrgrm. -Lookie, Former Ship Lookout",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134440.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 4504,
+      "name": "Dwarven Guard Cloak",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "22 Armor",
+      "stats": [
+        {
+          "text": "+1 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+6 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133757.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 5201,
+      "name": "Emberstone Staff",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Two-Hand",
+      "subclass": "Staff",
+      "weapon": {
+        "damage": "34 - 51 Damage",
+        "speed": "Speed 3.00",
+        "dps": "(14.2 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+8 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+8 Fire Resistance",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 80 / 80",
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135150.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 6677,
+      "name": "Spellcrafter Wand",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Ranged",
+      "subclass": "Wand",
+      "weapon": {
+        "damage": "24 - 45 Arcane Damage",
+        "speed": "Speed 1.70",
+        "dps": "(20.3 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+4 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 50 / 50",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135467.jpg"
+    }
+  ],
+  "stats": {
+    "health": 1317,
+    "power": 2331,
+    "powerType": "Mana",
+    "strength": {
+      "base": 21,
+      "effective": 23
+    },
+    "agility": {
+      "base": 31,
+      "effective": 32
+    },
+    "stamina": {
+      "base": 30,
+      "effective": 76
+    },
+    "intellect": {
+      "base": 73,
+      "effective": 128
+    },
+    "spirit": {
+      "base": 63,
+      "effective": 80
+    },
+    "armor": 331,
+    "defense": 159,
+    "attackPower": 13,
+    "rangedAttackPower": 0,
+    "spellPower": 47,
+    "spellHealing": 50,
+    "manaRegen": 81,
+    "meleeCrit": 2.7744005,
+    "rangedCrit": 4.9344006,
+    "spellCrit": 4.5008,
+    "meleeHit": 0,
+    "rangedHit": 0,
+    "spellHit": 0,
+    "dodge": 5.0944004,
+    "parry": 0,
+    "block": 0,
+    "mainHand": {
+      "min": 36.785713,
+      "max": 53.785713,
+      "speed": 2.941,
+      "dps": 15.3980665
+    },
+    "offHand": {
+      "min": 1.4285715,
+      "max": 1.4285715,
+      "speed": 1.961,
+      "dps": 0.7284913
+    },
+    "ranged": {
+      "min": 24,
+      "max": 45
+    },
+    "resistances": {
+      "arcane": 10,
+      "fire": 18,
+      "frost": 10,
+      "nature": 10,
+      "shadow": 10
+    }
+  }
+}

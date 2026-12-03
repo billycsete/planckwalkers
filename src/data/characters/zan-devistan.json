@@ -1,0 +1,369 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/185/8441017-main-raw.png",
+  "items": [
+    {
+      "slot": "SHOULDER",
+      "id": 270044,
+      "name": "Darkshire Shoulderguards",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Shoulder",
+      "subclass": "Leather",
+      "armor": "76 Armor",
+      "stats": [
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+7 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 47 / 50",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135039.jpg"
+    },
+    {
+      "slot": "SHIRT",
+      "id": 2575,
+      "name": "Red Linen Shirt",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135029.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 2041,
+      "name": "Tunic of Westfall",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Leather",
+      "armor": "92 Armor",
+      "stats": [
+        {
+          "text": "+11 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        }
+      ],
+      "enchant": "Enchanted: Stamina +1 and Armor +8",
+      "spells": [],
+      "durability": "Durability 86 / 90",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132722.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 13011,
+      "name": "Silver-lined Belt",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Waist",
+      "subclass": "Leather",
+      "armor": "55 Armor",
+      "stats": [
+        {
+          "text": "+9 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+4 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 31 / 35",
+      "requires": "Requires Level 22",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132511.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 281309,
+      "name": "Razormaw Shorts",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Legs",
+      "subclass": "Leather",
+      "armor": "82 Armor",
+      "stats": [
+        {
+          "text": "+8 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+6 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 62 / 65",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 270019,
+      "name": "Loch Walkers",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Feet",
+      "subclass": "Leather",
+      "armor": "58 Armor",
+      "stats": [
+        {
+          "text": "+4 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 39 / 40",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 270015,
+      "name": "Bravo's Armbands",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Wrist",
+      "subclass": "Leather",
+      "armor": "35 Armor",
+      "stats": [
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+3 Strength",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 25 / 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 3754,
+      "name": "Shepherd's Gloves",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Hands",
+      "subclass": "Leather",
+      "armor": "61 Armor",
+      "stats": [
+        {
+          "text": "+6 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+7 Strength",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 28 / 30",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132955.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 270053,
+      "name": "Ring of Ruin",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+6 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+4 Strength",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133350.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 2917,
+      "name": "Tranquil Ring",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+1 Intellect",
+          "bonus": false
+        },
+        {
+          "text": "+7 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133349.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 6340,
+      "name": "Fenrus' Hide",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "22 Armor",
+      "stats": [
+        {
+          "text": "+4 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+6 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 22",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134367.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 2000,
+      "name": "Archeus",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Two-Hand",
+      "subclass": "Sword",
+      "weapon": {
+        "damage": "63 - 95 Damage",
+        "speed": "Speed 3.30",
+        "dps": "(23.9 damage per second)"
+      },
+      "stats": [],
+      "spells": [
+        "Chance on hit: Blasts a target for 116 Arcane damage."
+      ],
+      "durability": "Durability 81 / 85",
+      "description": "Morgan Ladimore's sword.",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135278.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 3493,
+      "name": "Raptor's End",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Ranged",
+      "subclass": "Bow",
+      "weapon": {
+        "damage": "24 - 46 Damage",
+        "speed": "Speed 2.90",
+        "dps": "(12.1 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+2 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+2 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 62 / 65",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135491.jpg"
+    },
+    {
+      "slot": "AMMO",
+      "id": 3030,
+      "name": "Razor Arrow",
+      "quality": "COMMON",
+      "slotName": "Ammo",
+      "subclass": "Arrow",
+      "weapon": {
+        "damage": "Adds 7.5 damage per second",
+        "speed": "",
+        "dps": ""
+      },
+      "stats": [],
+      "spells": [],
+      "requires": "Requires Level 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132382.jpg"
+    }
+  ],
+  "stats": {
+    "health": 1007,
+    "power": 1230,
+    "powerType": "Mana",
+    "strength": {
+      "base": 34,
+      "effective": 48
+    },
+    "agility": {
+      "base": 64,
+      "effective": 108
+    },
+    "stamina": {
+      "base": 50,
+      "effective": 77
+    },
+    "intellect": {
+      "base": 37,
+      "effective": 47
+    },
+    "spirit": {
+      "base": 41,
+      "effective": 68
+    },
+    "armor": 705,
+    "defense": 148,
+    "attackPower": 198,
+    "rangedAttackPower": 258,
+    "spellPower": 0,
+    "spellHealing": 0,
+    "manaRegen": 73,
+    "meleeCrit": 5.1556,
+    "rangedCrit": 5.3556004,
+    "spellCrit": 6.0006,
+    "meleeHit": 0,
+    "rangedHit": 0,
+    "spellHit": 0,
+    "dodge": 8.5004,
+    "parry": 4.7200003,
+    "block": 0,
+    "mainHand": {
+      "min": 109.67143,
+      "max": 141.67143,
+      "speed": 3.3,
+      "dps": 38.082253
+    },
+    "offHand": {
+      "min": 14.6428585,
+      "max": 14.6428585,
+      "speed": 2,
+      "dps": 7.3214293
+    },
+    "ranged": {
+      "min": 99.44286,
+      "max": 121.44286
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 0,
+      "nature": 0,
+      "shadow": 0
+    }
+  }
+}

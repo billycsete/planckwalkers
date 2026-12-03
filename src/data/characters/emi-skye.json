@@ -1,0 +1,352 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/91/23127643-main-raw.png",
+  "items": [
+    {
+      "slot": "NECK",
+      "id": 281290,
+      "name": "Replica Crescent Necklace",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Neck",
+      "stats": [
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "description": "A cheap imitation of a sentimental necklace. With the original returned, this gift has been given meaning of its own.",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133298.jpg"
+    },
+    {
+      "slot": "SHOULDER",
+      "id": 4314,
+      "name": "Double-Stitched Woolen Shoulders",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Shoulder",
+      "subclass": "Cloth",
+      "armor": "27 Armor",
+      "stats": [
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+4 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 12 / 35",
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135037.jpg"
+    },
+    {
+      "slot": "SHIRT",
+      "id": 271668,
+      "name": "Thendal Survivalist's Shirt",
+      "quality": "COMMON",
+      "slotName": "Shirt",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/7813752.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 2041,
+      "name": "Tunic of Westfall",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Chest",
+      "subclass": "Leather",
+      "armor": "92 Armor",
+      "stats": [
+        {
+          "text": "+11 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 49 / 90",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132722.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 6319,
+      "name": "Girdle of the Blindwatcher",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Waist",
+      "subclass": "Leather",
+      "armor": "54 Armor",
+      "stats": [
+        {
+          "text": "+5 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+7 Spell Power",
+          "bonus": true
+        }
+      ],
+      "spells": [
+        "Equip: Increases your effective stealth detection level by 1."
+      ],
+      "durability": "Durability 16 / 35",
+      "requires": "Requires Level 21",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132492.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 270260,
+      "name": "Direhammer Leggings",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Legs",
+      "subclass": "Leather",
+      "armor": "72 Armor",
+      "stats": [
+        {
+          "text": "+4 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 38 / 60",
+      "requires": "Requires Level 13",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 4788,
+      "name": "Agile Boots",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Feet",
+      "subclass": "Leather",
+      "armor": "53 Armor",
+      "stats": [
+        {
+          "text": "+5 Agility",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 35 / 35",
+      "requires": "Requires Level 15",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 281251,
+      "name": "Courier's Wristguards",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Wrist",
+      "subclass": "Leather",
+      "armor": "37 Armor",
+      "stats": [
+        {
+          "text": "+3 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+3 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 13 / 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132601.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 2036,
+      "name": "Dusty Mining Gloves",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Hands",
+      "subclass": "Leather",
+      "armor": "46 Armor",
+      "stats": [
+        {
+          "text": "+2 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+3 Strength",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 10 / 20",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 264908,
+      "name": "Ancient Heirloom",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Finger",
+      "stats": [],
+      "spells": [],
+      "description": "Deep dents and scratches mar the dull surface of the intricate Kaldorei patterns. Faded but legible script on the inside of the band reads 'With love always, KG'.",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/629694.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 12006,
+      "name": "Meadow Ring of the Whale",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+3 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+3 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 17",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133354.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 5193,
+      "name": "Cape of the Brotherhood",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Back",
+      "armor": "21 Armor",
+      "stats": [
+        {
+          "text": "+5 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+3 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 19",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133760.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 279895,
+      "name": "Ironforge Greathammer",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Two-Hand",
+      "subclass": "Mace",
+      "weapon": {
+        "damage": "39 - 60 Damage",
+        "speed": "Speed 3.10",
+        "dps": "(16.0 damage per second)"
+      },
+      "stats": [],
+      "spells": [
+        "Chance on hit: Blasts a target for 42 Fire damage."
+      ],
+      "durability": "Durability 14 / 70",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133058.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 263411,
+      "name": "Idol of Shifting Tides",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Relic",
+      "subclass": "Idol",
+      "stats": [],
+      "spells": [
+        "Equip: Reduces the mana cost of shapeshifting spells by 40."
+      ],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134914.jpg"
+    }
+  ],
+  "stats": {
+    "health": 788,
+    "power": 964,
+    "powerType": "Mana",
+    "strength": {
+      "base": 32,
+      "effective": 35
+    },
+    "agility": {
+      "base": 37,
+      "effective": 70
+    },
+    "stamina": {
+      "base": 35,
+      "effective": 65
+    },
+    "intellect": {
+      "base": 51,
+      "effective": 51
+    },
+    "spirit": {
+      "base": 47,
+      "effective": 53
+    },
+    "armor": 542,
+    "defense": 119,
+    "attackPower": 50,
+    "rangedAttackPower": 0,
+    "spellPower": 11,
+    "spellHealing": 11,
+    "manaRegen": 64,
+    "meleeCrit": 6.835,
+    "rangedCrit": 3.1150005,
+    "spellCrit": 3.9777,
+    "meleeHit": 0,
+    "rangedHit": 0,
+    "spellHit": 0,
+    "dodge": 11.835,
+    "parry": 0,
+    "block": 0,
+    "mainHand": {
+      "min": 50.07143,
+      "max": 71.07143,
+      "speed": 3.039,
+      "dps": 19.931368
+    },
+    "offHand": {
+      "min": 4.071429,
+      "max": 4.071429,
+      "speed": 1.961,
+      "dps": 2.0762002
+    },
+    "ranged": {
+      "min": 1,
+      "max": 1
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 0,
+      "nature": 0,
+      "shadow": 0
+    }
+  }
+}

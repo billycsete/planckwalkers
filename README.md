@@ -40,6 +40,9 @@ are in `docs/content/`, so update both when something changes.
 
 The roster lists each person's WoW Forever characters by in-game name and surname. Their level,
 class and race come from the Blizzard API: `npm run fetch:characters` looks them up and writes
-`src/data/characters.json`, which the timeline reads. It needs `BLIZZARD_CLIENT_ID` and
-`BLIZZARD_CLIENT_SECRET` in `.env.local`. The deploy runs it before every build, and once an hour,
-using the repo secrets of the same names. Characters the lookup can't find are left off the chart.
+`src/data/characters.json`, which the timeline and its hover cards read. Gear and stats for each
+character's sheet go to `src/data/characters/<name-surname>.json`, which loads only when that sheet
+opens. Item icon links are cached in `scripts/item-icons.json` so each item is looked up once. It
+needs `BLIZZARD_CLIENT_ID` and `BLIZZARD_CLIENT_SECRET` in `.env.local`. The deploy runs it before
+every build, and once an hour, using the repo secrets of the same names. Characters the lookup can't
+find (including anyone under level 10) are left off the chart.

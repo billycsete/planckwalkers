@@ -1,0 +1,498 @@
+{
+  "render": "https://render.worldofwarcraft.com/forever-us/character/6925/74/5508938-main-raw.png",
+  "items": [
+    {
+      "slot": "HEAD",
+      "id": 14658,
+      "name": "Scorpashi Skullcap",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Head",
+      "subclass": "Leather",
+      "armor": "106 Armor",
+      "stats": [
+        {
+          "text": "+14 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+3 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+13 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 50 / 50",
+      "requires": "Requires Level 44",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133118.jpg"
+    },
+    {
+      "slot": "NECK",
+      "id": 10824,
+      "name": "Amberglow Talisman",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "Neck",
+      "stats": [
+        {
+          "text": "+1 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+7 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+10 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133294.jpg"
+    },
+    {
+      "slot": "SHOULDER",
+      "id": 15177,
+      "name": "Potent Shoulders of Power",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Shoulder",
+      "subclass": "Leather",
+      "armor": "98 Armor",
+      "stats": [
+        {
+          "text": "+30 Attack Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 50 / 50",
+      "requires": "Requires Level 44",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135044.jpg"
+    },
+    {
+      "slot": "CHEST",
+      "id": 14655,
+      "name": "Scorpashi Breastplate",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Chest",
+      "subclass": "Leather",
+      "armor": "131 Armor",
+      "stats": [
+        {
+          "text": "+17 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+8 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+4 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 85 / 85",
+      "requires": "Requires Level 44",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132722.jpg"
+    },
+    {
+      "slot": "WAIST",
+      "id": 10067,
+      "name": "Righteous Waistguard of the Bandit",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Waist",
+      "subclass": "Leather",
+      "armor": "74 Armor",
+      "stats": [
+        {
+          "text": "+5 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+11 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+12 Attack Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 30 / 30",
+      "requires": "Requires Level 44",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132505.jpg"
+    },
+    {
+      "slot": "LEGS",
+      "id": 8123,
+      "name": "Heraldic Leggings",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Legs",
+      "subclass": "Leather",
+      "armor": "114 Armor",
+      "stats": [
+        {
+          "text": "+14 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+13 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 65 / 65",
+      "requires": "Requires Level 44",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg"
+    },
+    {
+      "slot": "FEET",
+      "id": 287000,
+      "name": "Skin-Flayed Footguards",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Feet",
+      "subclass": "Leather",
+      "armor": "82 Armor",
+      "stats": [
+        {
+          "text": "+9 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+6 Stamina",
+          "bonus": false
+        },
+        {
+          "text": "+13 Attack Power",
+          "bonus": true
+        },
+        {
+          "text": "+13 Attack Power Vs Undead",
+          "bonus": true
+        }
+      ],
+      "enchant": "Enchanted: Stamina +4 and Armor +32",
+      "spells": [],
+      "durability": "Durability 50 / 50",
+      "requires": "Requires Level 34",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132543.jpg"
+    },
+    {
+      "slot": "WRIST",
+      "id": 10069,
+      "name": "Righteous Bracers of the Wolf",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Wrist",
+      "subclass": "Leather",
+      "armor": "57 Armor",
+      "stats": [
+        {
+          "text": "+8 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+8 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 30 / 30",
+      "requires": "Requires Level 44",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132613.jpg"
+    },
+    {
+      "slot": "HANDS",
+      "id": 9952,
+      "name": "Chieftain's Gloves of Agility",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Hands",
+      "subclass": "Leather",
+      "armor": "82 Armor",
+      "stats": [
+        {
+          "text": "+15 Agility",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 30 / 30",
+      "requires": "Requires Level 44",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132956.jpg"
+    },
+    {
+      "slot": "FINGER_1",
+      "id": 11975,
+      "name": "Topaz Ring of Power",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+24 Attack Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 44",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133349.jpg"
+    },
+    {
+      "slot": "FINGER_2",
+      "id": 12013,
+      "name": "Desert Ring of the Wolf",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Finger",
+      "stats": [
+        {
+          "text": "+8 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+8 Spirit",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 44",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133356.jpg"
+    },
+    {
+      "slot": "TRINKET_1",
+      "id": 280766,
+      "name": "Satchel of Potions",
+      "quality": "UNCOMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Trinket",
+      "stats": [],
+      "spells": [
+        "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
+      ],
+      "description": "Not every potion is meant for consumption.",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg"
+    },
+    {
+      "slot": "TRINKET_2",
+      "id": 3456,
+      "name": "Dog Whistle",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "unique": true,
+      "slotName": "Trinket",
+      "stats": [
+        {
+          "text": "+5 Shadow Resistance",
+          "bonus": false
+        }
+      ],
+      "spells": [
+        "Use: Summons a tracking hound that will protect you for 3 min. (10 Min Cooldown)"
+      ],
+      "requires": "Requires Level 25",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132161.jpg"
+    },
+    {
+      "slot": "BACK",
+      "id": 10071,
+      "name": "Righteous Cloak of the Beast",
+      "quality": "UNCOMMON",
+      "binding": "Binds when equipped",
+      "slotName": "Back",
+      "armor": "32 Armor",
+      "stats": [
+        {
+          "text": "+5 Agility",
+          "bonus": false
+        },
+        {
+          "text": "+4 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+9 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "requires": "Requires Level 44",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133758.jpg"
+    },
+    {
+      "slot": "MAIN_HAND",
+      "id": 275025,
+      "name": "Dunston's Ogre Duster",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "One-Hand",
+      "subclass": "Mace",
+      "weapon": {
+        "damage": "54 - 101 Damage",
+        "speed": "Speed 2.60",
+        "dps": "(29.8 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+10 Strength",
+          "bonus": false
+        },
+        {
+          "text": "+4 Stamina",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 90 / 90",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133045.jpg"
+    },
+    {
+      "slot": "OFF_HAND",
+      "id": 10823,
+      "name": "Vanquisher's Sword",
+      "quality": "RARE",
+      "binding": "Binds when picked up",
+      "slotName": "One-Hand",
+      "subclass": "Sword",
+      "weapon": {
+        "damage": "46 - 86 Damage",
+        "speed": "Speed 2.20",
+        "dps": "(30 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+22 Attack Power",
+          "bonus": true
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 90 / 90",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg"
+    },
+    {
+      "slot": "RANGED",
+      "id": 13038,
+      "name": "Swiftwind",
+      "quality": "RARE",
+      "binding": "Binds when equipped",
+      "slotName": "Ranged",
+      "subclass": "Crossbow",
+      "weapon": {
+        "damage": "34 - 51 Damage",
+        "speed": "Speed 2.00",
+        "dps": "(21.3 damage per second)"
+      },
+      "stats": [
+        {
+          "text": "+7 Agility",
+          "bonus": false
+        }
+      ],
+      "spells": [],
+      "durability": "Durability 75 / 75",
+      "requires": "Requires Level 35",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135533.jpg"
+    },
+    {
+      "slot": "TABARD",
+      "id": 275042,
+      "name": "Farholde Keep Tabard",
+      "quality": "COMMON",
+      "binding": "Binds when picked up",
+      "slotName": "Tabard",
+      "stats": [],
+      "spells": [],
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/7941422.jpg"
+    },
+    {
+      "slot": "AMMO",
+      "id": 11285,
+      "name": "Jagged Arrow",
+      "quality": "COMMON",
+      "slotName": "Ammo",
+      "subclass": "Arrow",
+      "weapon": {
+        "damage": "Adds 13 damage per second",
+        "speed": "",
+        "dps": ""
+      },
+      "stats": [],
+      "spells": [],
+      "requires": "Requires Level 40",
+      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135661.jpg"
+    }
+  ],
+  "stats": {
+    "health": 2331,
+    "power": 100,
+    "powerType": "Energy",
+    "strength": {
+      "base": 59,
+      "effective": 76
+    },
+    "agility": {
+      "base": 93,
+      "effective": 196
+    },
+    "stamina": {
+      "base": 56,
+      "effective": 118
+    },
+    "intellect": {
+      "base": 30,
+      "effective": 30
+    },
+    "spirit": {
+      "base": 39,
+      "effective": 90
+    },
+    "armor": 1200,
+    "defense": 215,
+    "attackPower": 441,
+    "rangedAttackPower": 517,
+    "spellPower": 0,
+    "spellHealing": 0,
+    "manaRegen": 0,
+    "meleeCrit": 10.760799,
+    "rangedCrit": 10.000799,
+    "spellCrit": 1,
+    "meleeHit": 3,
+    "rangedHit": 0,
+    "spellHit": 3,
+    "dodge": 20.302,
+    "parry": 10.799999,
+    "block": 0,
+    "mainHand": {
+      "min": 135.90001,
+      "max": 182.90001,
+      "speed": 2.6,
+      "dps": 61.307697
+    },
+    "offHand": {
+      "min": 86.475006,
+      "max": 116.47501,
+      "speed": 2.2,
+      "dps": 46.125
+    },
+    "ranged": {
+      "min": 133.85715,
+      "max": 150.85715
+    },
+    "resistances": {
+      "arcane": 0,
+      "fire": 0,
+      "frost": 0,
+      "nature": 0,
+      "shadow": 5
+    }
+  }
+}
