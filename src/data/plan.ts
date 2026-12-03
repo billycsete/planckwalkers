@@ -91,7 +91,7 @@ export const checkpoints: Checkpoint[] = [
 // Game-wide windows that aren't part of the leveling plan itself; a window with no `end` runs to the end of the plan
 export const keyDates: { start: string; end?: string; label: string }[] = [
   { start: '2026-09-17', end: '2026-10-23', label: 'Forever Beta' },
-  { start: '2026-10-27', end: '2026-11-04', label: 'Name Reservations' },
+  { start: '2026-10-24', end: '2026-11-04', label: 'Name Reservations' },
   { start: '2026-11-04', label: 'WoW Forever' },
 ]
 

@@ -10,6 +10,7 @@ import shamanIcon from '../assets/class-icons/shaman_totem.png'
 import warlockIcon from '../assets/class-icons/warlock_demon_hand.png'
 import warriorIcon from '../assets/class-icons/warrior_sword.png'
 import { checkpoints, formatDate, keyDates } from '../data/plan.ts'
+import { levelEffort } from '../data/xp.ts'
 import characterData from '../data/characters.json'
 import { roster, type CharacterClass } from '../data/roster.ts'
 
@@ -31,12 +32,11 @@ const TRACK_PAD = 24
 const MONTH_ROW = 28
 const DAY_ROW = 24
 const EVENT_ROW = 36
-const LEVEL_ROW = 48
-const HEADER_HEIGHT = MONTH_ROW + DAY_ROW + EVENT_ROW + LEVEL_ROW
+const DUNGEON_ROW = 28
+const LEVEL_ROW = 32
+const HEADER_HEIGHT = MONTH_ROW + DAY_ROW + EVENT_ROW + DUNGEON_ROW + LEVEL_ROW
 // Closest two level numbers can sit before the later one drops its label
-const LEVEL_LABEL_GAP = 20
-// Checkpoint pills are wider, so plain numbers keep further away from them
-const CHECKPOINT_LABEL_GAP = 32
+const LEVEL_LABEL_GAP = 16
 const CHARACTER_ROW = 56
 
 // Work in whole UTC days so daylight saving never shifts a marker
@@ -67,47 +67,32 @@ const launch = events.find((e) => e.label === 'WoW Forever')
 // The first Sunday on or after launch; day 0 of the epoch was a Thursday, so (day + 4) % 7 is the weekday
 const firstSunday = launch ? launch.day + ((7 - ((launch.day + 4) % 7)) % 7) : 0
 
-// The planned pace: level 0 at launch, level 5 by the end of launch day, level 10 by the end of the first weekend,
-// then each checkpoint's level by its date
-const pace = [
-  ...(launch
-    ? [
-        { day: launch.day, level: 0 },
-        { day: launch.day + 1, level: 5 },
-        { day: firstSunday + 1, level: 10 },
-      ]
-    : []),
-  ...milestones,
-]
+// The planned pace: level 5 by the end of launch day, level 10 by the end of the first weekend, then 10 to 60
+// along the XP curve, so each level's share of the time to 60 is its XP needed over mob XP. Checkpoints were
+// set to the Saturday nearest this curve, so a dungeon pill can sit a few days off its level's tick.
+const launchDay = launch?.day ?? startDay
+const level10Day = firstSunday + 1
+const effortFrom10 = [0]
+for (let level = 10; level < 60; level++) effortFrom10.push(effortFrom10[effortFrom10.length - 1] + levelEffort(level))
+const totalEffort = effortFrom10[effortFrom10.length - 1]
 
-// The day the plan expects a character to reach a level, interpolated between pace points.
-// Levels below the first point sit on launch day; anything past the last sits on the final checkpoint.
+// The day the plan expects a character to reach a level
 function expectedDay(level: number) {
-  if (level <= pace[0].level) return pace[0].day
-  for (let i = 1; i < pace.length; i++) {
-    const a = pace[i - 1]
-    const b = pace[i]
-    if (level <= b.level) return a.day + ((level - a.level) / (b.level - a.level)) * (b.day - a.day)
-  }
-  return pace[pace.length - 1].day
+  if (level <= 5) return launchDay + Math.max(level, 0) / 5
+  if (level <= 10) return launchDay + 1 + ((level - 5) / 5) * (level10Day - launchDay - 1)
+  return level10Day + (effortFrom10[Math.min(level, 60) - 10] / totalEffort) * (endDay - level10Day)
 }
 
-// Every level from 0 to 60 at its expected day. Checkpoint levels always show their pill; levels 1–4
-// crowd into launch day, so a plain number is dropped when it would sit too close to the last one
-// shown or to a checkpoint pill, and its tick still marks the spot.
-const checkpointByLevel = new Map(milestones.map((m) => [m.level, m]))
-const checkpointXs = milestones.map((m) => dayX(m.day))
+// Every level from 0 to 60 at its expected day. Each gets a number unless it would crowd the last one shown
+// (levels 1–4 all land on launch day); its tick still marks the spot.
 const levels = (() => {
   let lastLabelX = -Infinity
   return Array.from({ length: 61 }, (_, level) => {
     const day = expectedDay(level)
     const x = dayX(day)
-    const checkpoint = checkpointByLevel.get(level)
-    const labeled =
-      !!checkpoint ||
-      (x - lastLabelX >= LEVEL_LABEL_GAP && checkpointXs.every((cx) => Math.abs(cx - x) >= CHECKPOINT_LABEL_GAP))
+    const labeled = level === 60 || x - lastLabelX >= LEVEL_LABEL_GAP
     if (labeled) lastLabelX = x
-    return { level, day, x, labeled, checkpoint }
+    return { level, day, x, labeled }
   })
 })()
 
@@ -240,6 +225,9 @@ export default function Timeline() {
                 <div className="flex items-center px-4" style={{ height: EVENT_ROW }}>
                   Phase
                 </div>
+                <div className="flex items-center px-4" style={{ height: DUNGEON_ROW }}>
+                  Dungeons
+                </div>
                 {/* Nudged up to line up with the level numbers rather than the rail beneath them */}
                 <div className="flex items-center px-4 pb-2" style={{ height: LEVEL_ROW }}>
                   Level
@@ -254,7 +242,8 @@ export default function Timeline() {
                 >
                   <span className="truncate font-semibold">{person.name}</span>
                   <span className="truncate text-xs text-base-content/60">
-                    {person.found.length ? person.found.map((c) => c.name).join(', ') : 'No characters found yet'}
+                    {/* Just their main, the highest level one; found is sorted lowest first */}
+                    {person.found.at(-1)?.name ?? 'No characters found yet'}
                   </span>
                 </div>
               ))}
@@ -321,56 +310,64 @@ export default function Timeline() {
                 ))}
               </div>
 
-              {/* Expected level, one tick per level along a rail from launch to 60; checkpoints get a pill with their dungeons */}
+              {/* Dungeon checkpoints, a pill on each checkpoint's date with its dungeons on hover */}
+              <div className="relative" style={{ height: DUNGEON_ROW }}>
+                {milestones.map((m) => (
+                  <div
+                    key={m.date}
+                    // The translate makes this its own stacking context, so the tooltip's z-index has to be set here
+                    className="absolute top-1/2 z-30 -translate-x-1/2 -translate-y-1/2"
+                    style={{ left: dayX(m.day) }}
+                  >
+                    <div className="tooltip tooltip-bottom">
+                      <div className="tooltip-content w-64 p-3 text-left shadow-lg">
+                        <p className="mb-1 text-xs font-semibold">{formatDate(m.date)}</p>
+                        <ul className="space-y-1 text-xs">
+                          {m.dungeons.map((d) => (
+                            <li key={d.name} className="flex gap-2">
+                              <Castle className="mt-0.5 size-3.5 shrink-0 text-primary" aria-hidden />
+                              <div>
+                                <span className="font-semibold">Level {d.level}</span> · {d.name}
+                                <span className="block opacity-70">
+                                  {d.zone} · {d.range}
+                                </span>
+                              </div>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                      <button
+                        type="button"
+                        className="btn btn-outline btn-primary btn-xs h-5 gap-0.5 rounded-full bg-base-100 px-1.5 text-[10px] hover:bg-primary hover:text-white"
+                        aria-label={`Level ${m.level} checkpoint, ${formatDate(m.date)}`}
+                      >
+                        <Castle className="size-3" aria-hidden />
+                        {m.level}
+                      </button>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              {/* Expected level, one tick per level along a rail from launch to 60, each on the day the plan expects it */}
               <div className="relative" style={{ height: LEVEL_ROW }}>
                 <div
                   className="absolute bottom-2 h-px bg-base-content/20"
                   style={{ left: levels[0].x, width: levels[levels.length - 1].x - levels[0].x }}
                 />
-                {levels.map((l) => {
-                  const m = l.checkpoint
-                  return (
-                    <div
-                      key={l.level}
-                      // The translate makes this its own stacking context, so the tooltip's z-index has to be set here
-                      className={`absolute bottom-2 flex -translate-x-1/2 flex-col items-center ${m ? 'z-30' : ''}`}
-                      style={{ left: l.x }}
-                      title={m ? undefined : `Level ${l.level} · ${formatDate(new Date(Math.round(l.day) * DAY_MS).toISOString().slice(0, 10))}`}
-                    >
-                      {m ? (
-                        <div className="tooltip tooltip-bottom mb-0.5">
-                          <div className="tooltip-content w-64 p-3 text-left shadow-lg">
-                            <p className="mb-1 text-xs font-semibold">{formatDate(m.date)}</p>
-                            <ul className="space-y-1 text-xs">
-                              {m.dungeons.map((d) => (
-                                <li key={d.name} className="flex gap-2">
-                                  <Castle className="mt-0.5 size-3.5 shrink-0 text-primary" aria-hidden />
-                                  <div>
-                                    <span className="font-semibold">Level {d.level}</span> · {d.name}
-                                    <span className="block opacity-70">
-                                      {d.zone} · {d.range}
-                                    </span>
-                                  </div>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-                          <button
-                            type="button"
-                            className="btn btn-outline btn-primary btn-xs h-5 gap-0.5 rounded-full bg-base-100 px-1.5 text-[10px] hover:bg-primary hover:text-white"
-                            aria-label={`Level ${m.level} checkpoint, ${formatDate(m.date)}`}
-                          >
-                            <Castle className="size-3" aria-hidden />
-                            {m.level}
-                          </button>
-                        </div>
-                      ) : (
-                        l.labeled && <span className="mb-0.5 text-[10px] leading-none text-base-content/60">{l.level}</span>
-                      )}
-                      <span className={`w-px ${l.labeled ? 'h-2' : 'h-1'} ${m ? 'bg-primary' : 'bg-base-content/40'}`} />
-                    </div>
-                  )
-                })}
+                {levels.map((l) => (
+                  <div
+                    key={l.level}
+                    className="absolute bottom-2 flex -translate-x-1/2 flex-col items-center"
+                    style={{ left: l.x }}
+                    title={`Level ${l.level} · ${formatDate(new Date(Math.round(l.day) * DAY_MS).toISOString().slice(0, 10))}`}
+                  >
+                    {l.labeled && (
+                      <span className="mb-0.5 text-[10px] leading-none text-base-content/60">{l.level}</span>
+                    )}
+                    <span className={`w-px bg-base-content/40 ${l.labeled ? 'h-2' : 'h-1'}`} />
+                  </div>
+                ))}
               </div>
 
               {/* Character rows, with a faint line per day */}
@@ -425,12 +422,12 @@ export default function Timeline() {
                 ))}
               </div>
 
-              {/* Vertical guides drawn over everything below the date header */}
+              {/* Vertical guides from each dungeon pill down through its level tick and the character rows */}
               {milestones.map((m) => (
                 <div
                   key={m.date}
                   className="pointer-events-none absolute bottom-0 border-l border-dashed border-primary/40"
-                  style={{ left: dayX(m.day), top: HEADER_HEIGHT - 4 }}
+                  style={{ left: dayX(m.day), top: HEADER_HEIGHT - LEVEL_ROW - DUNGEON_ROW / 2 }}
                 />
               ))}
               <div
