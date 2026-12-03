@@ -12,18 +12,31 @@
   - Sielle Arcayus
 - **Danny**
   - Rocket Riot
+  - Sun Scream
 - **Diego**
   - Sleast Astolin
+- **Filipe**
+  - Kinnann Mugbrew
 - **Garrett**
   - Thumps Pumps
+  - Thumps Bumps
+  - Thumps Dumps
 - **Kevin**
   - Thund Urstorm
 - **Manuel**
   - Zan Devistan
+- **Mari**
+  - Hosanna Littlefaith
 - **Pat**
   - Dreizig Lightsworn
+- **Phil**
+  - Cresentia Skylance
+  - Canhas Cheeseburger
 - **Reyn**
   - Emi Skye
+  - Emi Ame
+  - Cloudie Skye
+  - Cloudie Ame
 - **Sheyla**
   - Lulu Lemonbeard
 - **Tiago**
@@ -33,6 +46,7 @@
   - Varrah Frost
 - **Tommy R**
   - Elroth Galewyn
+  - Darielas Youngfield
 - **Wyatt**
   - Cheese Weaver
 - **Jerry**
