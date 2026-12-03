@@ -1,3 +1,4 @@
+import { Swords } from 'lucide-react'
 import type { CharacterSummary } from '../data/character-types.ts'
 import ClassIcon from './ClassIcon.tsx'
 
@@ -75,10 +76,12 @@ export default function CharacterCard({ character }: { character: CharacterSumma
           )}
         </dl>
       )}
-      <p className="flex justify-between gap-2 opacity-60">
-        <span>{character.lastLogin ? `Online ${lastOnline(character.lastLogin)}` : ''}</span>
-        <span>Click for gear</span>
-      </p>
+      {character.lastLogin && <p className="opacity-60">Online {lastOnline(character.lastLogin)}</p>}
+      {/* The card is a hover tooltip, so this only looks like a button: the click lands on the character icon under it */}
+      <span className="btn btn-primary btn-sm pointer-events-none w-full gap-1.5" aria-hidden>
+        <Swords className="size-4" />
+        Click to view gear & stats
+      </span>
     </div>
   )
 }
