@@ -26,7 +26,7 @@ const classIcons: Record<string, string> & Record<CharacterClass, string> = {
 }
 
 const DAY_MS = 86_400_000
-const DAY_WIDTH = 28
+const DAY_WIDTH = 14
 const TRACK_PAD = 24
 const MONTH_ROW = 28
 const DAY_ROW = 24
