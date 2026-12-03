@@ -273,8 +273,9 @@ export default function Timeline() {
                 {milestones.map((m) => (
                   <div
                     key={m.date}
-                    // The translate makes this its own stacking context, so the tooltip's z-index has to be set here
-                    className="absolute top-1/2 z-30 -translate-x-1/2 -translate-y-1/2"
+                    // The translate makes this its own stacking context, so the tooltip's z-index has to be set here. It sits
+                    // under the pinned name column (z-20) until hovered, so pills scrolled behind the names stay hidden.
+                    className="absolute top-1/2 z-10 -translate-x-1/2 -translate-y-1/2 focus-within:z-30 hover:z-30"
                     style={{ left: dayX(m.day) }}
                   >
                     <div className="tooltip tooltip-bottom">
